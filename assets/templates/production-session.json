@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "session_id": null,
+  "created_at": null,
+  "mode": "draft",
+  "operation_status": "not-submitted",
+  "inspection_status": "not-inspected",
+  "acceptance_status": "pending",
+  "request": {
+    "deliverable": null,
+    "creative_language": null,
+    "audience": null,
+    "target_duration_seconds": null,
+    "duration_tolerance_seconds": null,
+    "hard_max_seconds": null,
+    "canonical_text": null,
+    "preserve": [],
+    "change": []
+  },
+  "environment": {
+    "surface": null,
+    "model": null,
+    "plan": null,
+    "capabilities_verified_at": null,
+    "integration": null
+  },
+  "authorization": {
+    "requested_operations": [],
+    "max_operations": null,
+    "max_generation_credits": null,
+    "max_song_downloads": null,
+    "publish": false,
+    "purchase": false,
+    "voice_enrollment": false,
+    "permanent_delete": false
+  },
+  "assets": [],
+  "inputs": {
+    "styles": null,
+    "lyrics_or_script": null,
+    "exclude": null,
+    "references": [],
+    "selected_ranges": []
+  },
+  "controls": {},
+  "original_prompt": null,
+  "effective_prompt": null,
+  "operations": [],
+  "costs": {
+    "quoted_generation_credits": null,
+    "actual_generation_credits": null,
+    "song_downloads_consumed": null
+  },
+  "evaluation": {
+    "criteria": [],
+    "observations": [],
+    "measurements": [],
+    "regressions": [],
+    "waivers": [],
+    "accepted_take_id": null
+  },
+  "outputs": [],
+  "rights_evidence": [],
+  "sources_used": [],
+  "unresolved_items": []
+}

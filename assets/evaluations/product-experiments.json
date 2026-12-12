@@ -1,0 +1,272 @@
+[
+  {
+    "id": "variety-effective-prompt",
+    "kind": "authorized-product-experiment",
+    "design": "Same musical brief with Variety at zero and one available higher setting.",
+    "outcomes": "Effective style text, adherence, desired diversity and unexpected drift.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "model-comparison",
+    "kind": "authorized-product-experiment",
+    "design": "Same brief and available controls across mini, core and wild.",
+    "outcomes": "Acceptance rate, subjective musical criteria, cost and time-to-acceptable result.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "max-long-track",
+    "kind": "authorized-product-experiment",
+    "design": "Same long-form brief under standard and Max, with actual quotes recorded.",
+    "outcomes": "Beginning/middle/end quality and identity continuity, not only the intro.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "role-verbs",
+    "kind": "authorized-product-experiment",
+    "design": "Descriptor-led direction versus instrument-role verbs with equivalent musical intent.",
+    "outcomes": "Instrument persistence, masking, section contrast and prompt length confounding.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "prompt-density",
+    "kind": "authorized-product-experiment",
+    "design": "Compact direction versus a longer consistent direction.",
+    "outcomes": "Adherence, coherence, omitted requirements and instruction conflict.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "exclude-harmony",
+    "kind": "authorized-product-experiment",
+    "design": "Otherwise fixed solo-lead brief with and without a relevant exclusion.",
+    "outcomes": "Unwanted backing vocals, lead quality and unintended side effects.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "proper-name-repair",
+    "kind": "authorized-product-experiment",
+    "design": "A scoped name repair using canonical text versus a phonetic variant.",
+    "outcomes": "Word accuracy, naturalness and collateral change outside the target range.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "voice-continuity",
+    "kind": "authorized-product-experiment",
+    "design": "One authorized voice asset across representative song sections and genres.",
+    "outcomes": "Perceptual identity drift, intelligibility and interaction with production direction.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "reference-influence",
+    "kind": "authorized-product-experiment",
+    "design": "Low/middle/high available Audio Influence with the same authorized reference.",
+    "outcomes": "Reference retention, desired transformation and accidental copying of unwanted traits.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "beatbox-reference",
+    "kind": "authorized-product-experiment",
+    "design": "The same rhythm intent with text only and an authorized guide recording.",
+    "outcomes": "Actual rhythmic correspondence and musical quality; no assumption from old-model guides.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "exact-duration",
+    "kind": "authorized-product-experiment",
+    "design": "Target-control and arrangement planning versus descriptive time text alone.",
+    "outcomes": "Measured runtime, rushed words, instrumental padding and ending quality.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "local-edit-regression",
+    "kind": "authorized-product-experiment",
+    "design": "Several localized word/line repairs on accepted parent material.",
+    "outcomes": "Correction success and audible changes in protected regions.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "sounds-loop-seam",
+    "kind": "authorized-product-experiment",
+    "design": "Equivalent loop prompts with different explicit continuity wording.",
+    "outcomes": "Loop timing, seam audibility, tails and grid fit.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "speech-short-pilot",
+    "kind": "authorized-product-experiment",
+    "design": "Representative authorized script with difficult names and desired cadence.",
+    "outcomes": "Actual words, pauses, accent, music masking and current export behavior.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "stem-reconstruction",
+    "kind": "authorized-product-experiment",
+    "design": "Choose native separation modes available for the same authorized source.",
+    "outcomes": "Bleed, missing content, artifacts, reconstruction and action cost.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "midi-transcription",
+    "kind": "authorized-product-experiment",
+    "design": "Transcribe simple monophonic and more complex authorized passages.",
+    "outcomes": "Pitch, onset, duration, spurious notes and manual correction effort.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "studio-print-check",
+    "kind": "authorized-product-experiment",
+    "design": "Export a controlled project with known automation and effect changes.",
+    "outcomes": "Common alignment, intended processing, actual codec/sample rate and audible tails.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  },
+  {
+    "id": "album-visibility-preflight",
+    "kind": "authorized-product-experiment",
+    "design": "Inspect a draft album containing unpublished owned tracks without publishing.",
+    "outcomes": "Visible warning, track inclusion and authorization scope; no public state change.",
+    "prerequisites": [
+      "Explicit authorized scope and spending",
+      "Verified account capability",
+      "Input rights and preserved parent assets",
+      "Predeclared acceptance criteria"
+    ],
+    "replication": "Choose repeated generation-level groups appropriate to the authorized budget; retain paired candidate relationships.",
+    "status": "not-run",
+    "results": null
+  }
+]

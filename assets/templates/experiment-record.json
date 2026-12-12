@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "question": null,
+  "hypothesis": null,
+  "status": "not-run",
+  "fixed_conditions": {},
+  "varied_condition": null,
+  "authorized_scope": null,
+  "generation_groups": [],
+  "observations": [],
+  "decision": null,
+  "limitations": []
+}

@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "model-core",
+    "family": "creation",
+    "capability": "v6 controlled generation",
+    "source_ids": [
+      "current-models",
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Paid core model; vendor positioning is not a quality benchmark.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "model-wild",
+    "family": "creation",
+    "capability": "v6-wild exploration",
+    "source_ids": [
+      "current-models",
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Compare with the same brief; outcomes remain stochastic.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "model-mini",
+    "family": "creation",
+    "capability": "v6-mini generation",
+    "source_ids": [
+      "current-models",
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Available to all tiers; no universal quality ranking established.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "model-selection",
+    "family": "creation",
+    "capability": "Choose and retain a model",
+    "source_ids": [
+      "model-picker"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Read the actual selected model before charging a generation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "older-song-iteration",
+    "family": "creation",
+    "capability": "Continue an older-model song",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Original remains; new output uses v6 rather than the retired model.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "simple-mode",
+    "family": "creation",
+    "capability": "Natural-language task routing",
+    "source_ids": [
+      "v6-faq",
+      "simple-mode"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Automatic workflow selection does not guarantee isolated edits.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "custom-fields",
+    "family": "creation",
+    "capability": "Separate style and lyrics fields",
+    "source_ids": [
+      "own-lyrics",
+      "simple-mode"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Custom/Advanced labels and current field limits need UI confirmation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "user-lyrics",
+    "family": "lyrics",
+    "capability": "Supply original lyrics",
+    "source_ids": [
+      "own-lyrics"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Validate performed words against the approved text.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/prompting-lyrics-and-musical-direction.md"
+  },
+  {
+    "id": "instrumental-generation",
+    "family": "creation",
+    "capability": "Create without a lead vocal",
+    "source_ids": [
+      "simple-mode",
+      "own-lyrics"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Listen for unwanted humming, choir or incidental words.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "multimodal-text",
+    "family": "references",
+    "capability": "Use written intent as a reference",
+    "source_ids": [
+      "v6-launch",
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Describe the musical function, not only a scene.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "multimodal-audio",
+    "family": "references",
+    "capability": "Use uploaded audio",
+    "source_ids": [
+      "v6-faq",
+      "pricing"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Current upload duration differs from older instructions.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "multimodal-image",
+    "family": "references",
+    "capability": "Create from an image",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Not a guarantee of visual analysis accuracy or exact musical mapping.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "multimodal-video",
+    "family": "references",
+    "capability": "Create from a video",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Input support is not an exact timecode synchronization contract.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "multisong-reference",
+    "family": "references",
+    "capability": "Combine multiple song references",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Record ownership and the intended role of every source.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "playlist-reference",
+    "family": "references",
+    "capability": "Use a playlist as inspiration",
+    "source_ids": [
+      "v6-faq",
+      "inspire"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Avoid incoherent sources when a stable identity is desired.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "variety-control",
+    "family": "controls",
+    "capability": "Allow or prevent style rewriting",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Zero is documented for retaining control of supplied style tags.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "weirdness-control",
+    "family": "controls",
+    "capability": "Adjust exploratory behavior",
+    "source_ids": [
+      "creative-sliders"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Inherited control semantics; no universal v6 optimum.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "style-influence",
+    "family": "controls",
+    "capability": "Adjust style adherence",
+    "source_ids": [
+      "creative-sliders"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Resolve contradictory instructions before raising adherence.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "audio-influence",
+    "family": "controls",
+    "capability": "Adjust audio-reference influence",
+    "source_ids": [
+      "creative-sliders"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Reference-conditioned availability and labels require current UI inspection.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "max-mode",
+    "family": "controls",
+    "capability": "Use extra compute for consistency",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Higher cost; multiplier and actual action charge must be checked.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "duration-target",
+    "family": "controls",
+    "capability": "Request a target duration",
+    "source_ids": [
+      "release-notes"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Current range and enforcement precision are unverified.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "generation-duration",
+    "family": "creation",
+    "capability": "Generate up to eight minutes",
+    "source_ids": [
+      "song-duration"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Generation ceiling is not upload limit or exact runtime.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "exclude-field",
+    "family": "controls",
+    "capability": "Exclude unwanted elements",
+    "source_ids": [
+      "exclude"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Not a guaranteed filter against every unwanted sound.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "vocal-gender",
+    "family": "controls",
+    "capability": "Request a vocal-gender direction",
+    "source_ids": [
+      "vocal-gender"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "A direction rather than a guaranteed identity or casting system.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "lyric-co-writing",
+    "family": "lyrics",
+    "capability": "Co-write and revise lyrics",
+    "source_ids": [
+      "release-notes",
+      "pricing"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Inspect the current Lyricist flow; approval preserves authorial intent.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/prompting-lyrics-and-musical-direction.md"
+  },
+  {
+    "id": "lyric-writing-style",
+    "family": "lyrics",
+    "capability": "Reuse a saved writing style",
+    "source_ids": [
+      "release-notes"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Available behavior is release-noted, not authenticated here.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/prompting-lyrics-and-musical-direction.md"
+  },
+  {
+    "id": "lyric-variants",
+    "family": "lyrics",
+    "capability": "Explore rhyme and lyric alternatives",
+    "source_ids": [
+      "release-notes"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Do not overwrite an approved line without authorization.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/prompting-lyrics-and-musical-direction.md"
+  },
+  {
+    "id": "word-level-edit",
+    "family": "editing",
+    "capability": "Change one word or lyric line",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Verify surrounding audio preservation; this is not guaranteed bit identity.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "section-language-edit",
+    "family": "editing",
+    "capability": "Change a section in plain language",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Specify editable range and protected material.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "replace-section",
+    "family": "editing",
+    "capability": "Replace a selected section",
+    "source_ids": [
+      "replace-section"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Inspect lyric overlap and seams in the resulting complete track.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "extend-song",
+    "family": "editing",
+    "capability": "Continue from a chosen point",
+    "source_ids": [
+      "extend"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Select a continuation and assemble the complete song.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "assemble-whole-song",
+    "family": "editing",
+    "capability": "Use Get Whole Song",
+    "source_ids": [
+      "extend"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "An extension preview is not necessarily the final full deliverable.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "crop-song",
+    "family": "editing",
+    "capability": "Trim an unwanted region",
+    "source_ids": [
+      "crop"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Preserve the original and inspect the final transient or reverb tail.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "editor-fades",
+    "family": "editing",
+    "capability": "Apply song-editor fades",
+    "source_ids": [
+      "song-editor"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Older editor guide; inspect current labels and available surface.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "editor-add-section",
+    "family": "editing",
+    "capability": "Add an arrangement section",
+    "source_ids": [
+      "song-editor"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Older guide's beat-count workflow requires UI confirmation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "editor-reorder",
+    "family": "editing",
+    "capability": "Reorder arrangement sections",
+    "source_ids": [
+      "song-editor"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Evaluate transitions and lyric chronology after moving material.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "cover-song",
+    "family": "editing",
+    "capability": "Reinterpret a song with a cover",
+    "source_ids": [
+      "covers-legacy",
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-conflicted",
+      "official-current"
+    ],
+    "scope_and_limit": "Old launch offers are not current quotas or pricing.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "reuse-prompt",
+    "family": "editing",
+    "capability": "Reuse inputs for a new generation",
+    "source_ids": [
+      "change-voice-legacy"
+    ],
+    "evidence_classes": [
+      "official-conflicted"
+    ],
+    "scope_and_limit": "A new rendering is not a local repair.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "remaster-song",
+    "family": "editing",
+    "capability": "Generate a revised rendering",
+    "source_ids": [
+      "remaster"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Not equivalent to deterministic loudness mastering.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "remaster-variation",
+    "family": "controls",
+    "capability": "Choose remaster variation",
+    "source_ids": [
+      "remaster"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Subtle, Normal and High are separate from other exploration controls.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/models-modes-and-controls.md"
+  },
+  {
+    "id": "add-vocals",
+    "family": "editing",
+    "capability": "Add a vocal to an instrumental",
+    "source_ids": [
+      "add-vocals",
+      "pricing"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Current plan entitlement overrides older beta descriptions.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "add-instrumental",
+    "family": "editing",
+    "capability": "Add instrumentation to existing material",
+    "source_ids": [
+      "pricing"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Existence confirmed; complete current click path not reviewed.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "mashup",
+    "family": "editing",
+    "capability": "Combine roles from several sources",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Source separation and preservation are listening tests, not assumptions.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "sample-isolate-build",
+    "family": "editing",
+    "capability": "Isolate a passage and build around it",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Timestamp and desired source role should be explicit.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "remix-speed",
+    "family": "editing",
+    "capability": "Adjust speed in a remix workflow",
+    "source_ids": [
+      "pricing",
+      "remix-howto"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Current exact operation and downstream rights require inspection.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/audio-references-remix-and-editing.md"
+  },
+  {
+    "id": "inspire-playlist",
+    "family": "identity",
+    "capability": "Inspire from a coherent playlist",
+    "source_ids": [
+      "inspire"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Inherited recommendation, not a validated universal playlist size.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "persona-create",
+    "family": "identity",
+    "capability": "Capture a song's reusable identity",
+    "source_ids": [
+      "personas"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Check visibility and distinguish style essence from an own-voice profile.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "persona-use",
+    "family": "identity",
+    "capability": "Create with a saved Persona",
+    "source_ids": [
+      "personas",
+      "model-picker"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Check compatibility with the selected v6 route.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "voice-create",
+    "family": "identity",
+    "capability": "Create a verified own-voice profile",
+    "source_ids": [
+      "voices-setup",
+      "voices-faq"
+    ],
+    "evidence_classes": [
+      "official-conflicted",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Ownership, adult eligibility and regional availability are preconditions.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "voice-verification",
+    "family": "identity",
+    "capability": "Verify an own-voice recording",
+    "source_ids": [
+      "voices-setup"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Do not bypass identity or consent checks.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "voice-conditioning",
+    "family": "identity",
+    "capability": "Create with an own-voice profile",
+    "source_ids": [
+      "voices-faq",
+      "voice-tips",
+      "model-picker"
+    ],
+    "evidence_classes": [
+      "official-conflicted",
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Older model-specific setup text is not the current model picker.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "custom-model-create",
+    "family": "identity",
+    "capability": "Build a private Custom Model",
+    "source_ids": [
+      "custom-models"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Documented minimum catalog and model-count limits need recheck before setup.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "custom-model-migration",
+    "family": "identity",
+    "capability": "Use automatically upgraded Custom Models",
+    "source_ids": [
+      "v6-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Old songs persist; new outputs are not acoustically identical by contract.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "my-taste",
+    "family": "identity",
+    "capability": "Apply account personalization",
+    "source_ids": [
+      "my-taste"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Disable or record it for comparable experiments.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/voices-personas-and-musical-identity.md"
+  },
+  {
+    "id": "sounds-one-shot",
+    "family": "sounds",
+    "capability": "Generate an individual sound event",
+    "source_ids": [
+      "sounds"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Experimental; script-style scene prose may not isolate the desired event.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md"
+  },
+  {
+    "id": "sounds-loop",
+    "family": "sounds",
+    "capability": "Generate a musical or sound loop",
+    "source_ids": [
+      "sounds"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check seam, meter, phase and duration in the exported audio.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md"
+  },
+  {
+    "id": "sounds-tempo-key",
+    "family": "sounds",
+    "capability": "Request loop BPM and key",
+    "source_ids": [
+      "sounds"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Hints do not establish measured tempo or harmony.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md"
+  },
+  {
+    "id": "speech-generate",
+    "family": "speech",
+    "capability": "Generate spoken performance",
+    "source_ids": [
+      "speech-launch"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Separate beta product; do not inherit music-model constraints.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md"
+  },
+  {
+    "id": "speech-direction",
+    "family": "speech",
+    "capability": "Direct spoken tone and delivery",
+    "source_ids": [
+      "speech-launch",
+      "speech-ui"
+    ],
+    "evidence_classes": [
+      "access-limited",
+      "official-current"
+    ],
+    "scope_and_limit": "Exact supported controls and parsing need authenticated confirmation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md"
+  },
+  {
+    "id": "speech-delivery",
+    "family": "speech",
+    "capability": "Prepare spoken output for a project",
+    "source_ids": [
+      "speech-launch"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Export formats, limits and credit tariff are open verification items.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md"
+  },
+  {
+    "id": "studio-project",
+    "family": "studio",
+    "capability": "Build a multitrack project",
+    "source_ids": [
+      "studio-overview",
+      "studio-launch"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Premier workspace; rendered songs and editable projects differ.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-chat",
+    "family": "studio",
+    "capability": "Direct Studio with contextual Chat",
+    "source_ids": [
+      "studio-chat"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Selection scope is part of the instruction.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-chat-history",
+    "family": "studio",
+    "capability": "Use project-scoped Chat history",
+    "source_ids": [
+      "studio-chat"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Do not assume a conversation carries to another project.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-chat-arrangement",
+    "family": "studio",
+    "capability": "Request arrangement changes",
+    "source_ids": [
+      "studio-chat"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Approve only requested changes and inspect protected tracks.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-chat-generate",
+    "family": "studio",
+    "capability": "Generate musical parts with Chat",
+    "source_ids": [
+      "studio-chat"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "A proposed action is not proof of successful rendering.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-takes",
+    "family": "studio",
+    "capability": "Audition alternative takes",
+    "source_ids": [
+      "studio-takes"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Listen in context and preserve the previous committed take.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-take-feedback",
+    "family": "studio",
+    "capability": "Provide take-specific feedback",
+    "source_ids": [
+      "studio-takes"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Feedback describes a fault; it does not prove that it was fixed.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-commit-take",
+    "family": "studio",
+    "capability": "Commit a selected take",
+    "source_ids": [
+      "studio-takes"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Confirm which take is active and retain reversibility.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-library",
+    "family": "studio",
+    "capability": "Search and place library material",
+    "source_ids": [
+      "studio-library"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Avoid simultaneous preview playback being mistaken for a mix defect.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-audio-import",
+    "family": "studio",
+    "capability": "Import audio to the timeline",
+    "source_ids": [
+      "studio-overview"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check supported format, rights and alignment.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-record-audio",
+    "family": "studio",
+    "capability": "Record a microphone or instrument",
+    "source_ids": [
+      "studio-recording"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check armed track, selected device and monitoring.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-record-preroll",
+    "family": "studio",
+    "capability": "Use a count-in before recording",
+    "source_ids": [
+      "studio-recording"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Do not confuse preroll with content in the final export.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-latency",
+    "family": "studio",
+    "capability": "Calibrate recording latency",
+    "source_ids": [
+      "studio-recording"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Measure alignment after capture rather than trusting a setting alone.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-tempo-meter",
+    "family": "studio",
+    "capability": "Set session tempo and time signature",
+    "source_ids": [
+      "studio-overview"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Session grid does not automatically make all audio conform.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-loop",
+    "family": "studio",
+    "capability": "Loop a clip",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Validate the seam in playback and after export.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-reverse",
+    "family": "studio",
+    "capability": "Reverse a clip",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Protect the original and verify the intended range.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-warp",
+    "family": "studio",
+    "capability": "Stretch or warp audio",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Inspect transients, sustained tones and timing artifacts.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-quantize",
+    "family": "studio",
+    "capability": "Quantize clip timing",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Musical feel may be damaged by aggressive correction.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-pitch",
+    "family": "studio",
+    "capability": "Change audio pitch",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Pitch, speed and formants are separate production decisions.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-formant",
+    "family": "studio",
+    "capability": "Change vocal or tonal formants",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Do not describe a formant shift as identity verification.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-speed",
+    "family": "studio",
+    "capability": "Change clip playback speed",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check whether pitch changes in the selected operation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-gain",
+    "family": "studio",
+    "capability": "Set clip level",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Loudness changes can bias A/B judgments.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-clip-split",
+    "family": "studio",
+    "capability": "Split at the playhead",
+    "source_ids": [
+      "studio-clips",
+      "studio-shortcuts"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check the selected clip and click-free boundaries.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-lineage",
+    "family": "studio",
+    "capability": "Inspect clip source metadata",
+    "source_ids": [
+      "studio-clips"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Preserve parent references in project records.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "studio-dry",
+    "family": "studio",
+    "capability": "Generate a drier take",
+    "source_ids": [
+      "studio-dry"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "AI removal of baked effects is not an exact inverse process.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md"
+  },
+  {
+    "id": "midi-import",
+    "family": "midi",
+    "capability": "Import MIDI",
+    "source_ids": [
+      "studio-overview",
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check tempo interpretation and instrument assignment.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-record",
+    "family": "midi",
+    "capability": "Record a MIDI performance",
+    "source_ids": [
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Device support differs by browser and platform.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-piano-roll",
+    "family": "midi",
+    "capability": "Edit notes and lengths",
+    "source_ids": [
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Editable notes offer stronger timing control than prompt cues.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-velocity",
+    "family": "midi",
+    "capability": "Edit note velocities",
+    "source_ids": [
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Audible effect depends on the instrument patch.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-quantize",
+    "family": "midi",
+    "capability": "Quantize MIDI notes",
+    "source_ids": [
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Choose the musical grid and retain intentional expression.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-chords",
+    "family": "midi",
+    "capability": "Use chord editing tools",
+    "source_ids": [
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Verify actual voicing and inversion, not only the label.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-arpeggiator",
+    "family": "midi",
+    "capability": "Create arpeggiated note motion",
+    "source_ids": [
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check gate, timing and harmonic interpretation in context.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-computer-keyboard",
+    "family": "midi",
+    "capability": "Play using the typing keyboard",
+    "source_ids": [
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Keyboard focus must not trigger editing commands accidentally.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-controller",
+    "family": "midi",
+    "capability": "Use a connected MIDI controller",
+    "source_ids": [
+      "studio-midi",
+      "studio-overview"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Safari does not provide the documented Web MIDI route.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-learn",
+    "family": "midi",
+    "capability": "Map controller inputs",
+    "source_ids": [
+      "studio-midi"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Confirm selected target, active mapping and transport behavior.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "audio-to-midi",
+    "family": "midi",
+    "capability": "Convert audio into editable notes",
+    "source_ids": [
+      "studio-overview",
+      "studio-export"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "A transcription estimate, not a perfect score or source separation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-to-audio",
+    "family": "midi",
+    "capability": "Condition new audio on a MIDI clip",
+    "source_ids": [
+      "studio-overview",
+      "studio-launch"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Musical conditioning is not identical deterministic synthesis.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "midi-export",
+    "family": "midi",
+    "capability": "Export MIDI",
+    "source_ids": [
+      "studio-export"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Distinguish an existing MIDI clip from a charged transcription action.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "synth-wavetable",
+    "family": "synthesis",
+    "capability": "Design a wavetable instrument",
+    "source_ids": [
+      "studio-wavetable"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "A native Studio instrument rather than an external VST host.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "synth-oscillators",
+    "family": "synthesis",
+    "capability": "Balance oscillators and sub oscillator",
+    "source_ids": [
+      "studio-wavetable"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check tuning, masking and gain.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "synth-unison",
+    "family": "synthesis",
+    "capability": "Use unison, spread and wavetable motion",
+    "source_ids": [
+      "studio-wavetable"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Audition mono compatibility and low-frequency width.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "synth-filter",
+    "family": "synthesis",
+    "capability": "Shape the synthesizer with filtering",
+    "source_ids": [
+      "studio-wavetable"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Automation and modulation can alter apparent loudness.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "synth-modulation",
+    "family": "synthesis",
+    "capability": "Route envelopes and LFOs",
+    "source_ids": [
+      "studio-wavetable"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Keep routing understandable and inspect unexpected modulation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "synth-playing-mode",
+    "family": "synthesis",
+    "capability": "Choose mono, poly, legato and glide",
+    "source_ids": [
+      "studio-wavetable"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Playing mode interacts with recorded note overlaps.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "synth-own-wave",
+    "family": "synthesis",
+    "capability": "Use an uploaded or captured waveform",
+    "source_ids": [
+      "studio-wavetable"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Permission to use source audio still applies.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-chain",
+    "family": "effects",
+    "capability": "Build and reorder a native effect chain",
+    "source_ids": [
+      "studio-effects"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Order changes sound; there is no universal correct chain.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-eq",
+    "family": "effects",
+    "capability": "Shape tone with equalization",
+    "source_ids": [
+      "studio-effects",
+      "eq-guide"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Frequency recipes are starting points, not universal fixes.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-compressor",
+    "family": "effects",
+    "capability": "Control dynamics with compression",
+    "source_ids": [
+      "studio-effects",
+      "compression-guide"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Loudness-match comparisons and monitor transient loss.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-sidechain",
+    "family": "effects",
+    "capability": "Duck one signal from another",
+    "source_ids": [
+      "studio-effects"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check source routing and musical recovery timing.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-reverb",
+    "family": "effects",
+    "capability": "Add algorithmic reverb",
+    "source_ids": [
+      "studio-effects"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check intelligibility, predelay and low-frequency buildup.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-convolution",
+    "family": "effects",
+    "capability": "Use convolution and impulse responses",
+    "source_ids": [
+      "studio-effects"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Imported impulse responses need an appropriate license.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-delay",
+    "family": "effects",
+    "capability": "Add delay",
+    "source_ids": [
+      "studio-effects"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Verify rhythmic placement and tail handling.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-distortion",
+    "family": "effects",
+    "capability": "Add distortion or saturation",
+    "source_ids": [
+      "studio-effects"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Inspect unwanted aliasing or harshness rather than assuming warmth.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-gate",
+    "family": "effects",
+    "capability": "Gate a signal",
+    "source_ids": [
+      "studio-effects"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Protect word endings and natural instrument decays.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-presets-bypass",
+    "family": "effects",
+    "capability": "Compare presets and bypass states",
+    "source_ids": [
+      "studio-effects"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Match levels to avoid preference for a louder state.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "fx-custom-plugin",
+    "family": "effects",
+    "capability": "Design a native plugin through Chat",
+    "source_ids": [
+      "studio-effects",
+      "studio-launch"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Not VST or AU compatibility; launch pricing is not a perpetual promise.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "automation-lanes",
+    "family": "automation",
+    "capability": "Draw parameter automation",
+    "source_ids": [
+      "studio-automation"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check the time range and active parameter.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "automation-curves",
+    "family": "automation",
+    "capability": "Shape automation curves",
+    "source_ids": [
+      "studio-automation"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Extreme curves can create unwanted jumps.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "automation-volume-pan",
+    "family": "automation",
+    "capability": "Automate level and panorama",
+    "source_ids": [
+      "studio-automation"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Keep vocal placement and mono balance under review.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "automation-effects",
+    "family": "automation",
+    "capability": "Automate effect parameters",
+    "source_ids": [
+      "studio-automation"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Verify that printed exports include the intended automation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "automation-knob-lock",
+    "family": "automation",
+    "capability": "Resolve an automation-controlled knob",
+    "source_ids": [
+      "studio-automation"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "A controlled knob is not necessarily a broken device.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md"
+  },
+  {
+    "id": "stems-auto",
+    "family": "stems",
+    "capability": "Automatically separate a mix",
+    "source_ids": [
+      "advanced-stems",
+      "pricing"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Separated stems can contain leakage and reconstruction artifacts.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "stems-target",
+    "family": "stems",
+    "capability": "Split a target source from a mix",
+    "source_ids": [
+      "advanced-stems",
+      "pricing"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Verify the source exists before a charged extraction.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "stems-advanced",
+    "family": "stems",
+    "capability": "Use advanced instrument separation",
+    "source_ids": [
+      "advanced-stems",
+      "pricing"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Premier feature; exact charge semantics require action-level confirmation.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "stems-external-audio",
+    "family": "stems",
+    "capability": "Separate an authorized external recording",
+    "source_ids": [
+      "studio-launch",
+      "advanced-stems"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Technical capability does not supply input rights.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-song-mp3",
+    "family": "export",
+    "capability": "Download an MP3 song",
+    "source_ids": [
+      "download-formats"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Format availability differs from commercial-use eligibility.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-song-wav",
+    "family": "export",
+    "capability": "Download a WAV song",
+    "source_ids": [
+      "download-formats"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Paid web flow; inspect current actual file parameters.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-song-video",
+    "family": "export",
+    "capability": "Download the available song video",
+    "source_ids": [
+      "download-formats"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Not a promise of arbitrary generated music-video editing.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-song-stems",
+    "family": "export",
+    "capability": "Download available song stems",
+    "source_ids": [
+      "download-formats",
+      "download-counting"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Separation and downloading are distinct operations and ledgers.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-studio-full",
+    "family": "export",
+    "capability": "Export a full Studio mix",
+    "source_ids": [
+      "studio-export",
+      "studio-launch"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Inspect actual format; official pages differ on available MP3 wording.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-studio-range",
+    "family": "export",
+    "capability": "Export a selected timeline range",
+    "source_ids": [
+      "studio-export"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Measure endpoints and include intended tails.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-studio-multitrack",
+    "family": "export",
+    "capability": "Export synchronized multitracks",
+    "source_ids": [
+      "studio-export",
+      "studio-launch"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Verify common start, length and session tempo.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-studio-stem",
+    "family": "export",
+    "capability": "Export an individual Studio track",
+    "source_ids": [
+      "studio-export"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check whether effects, automation and intended routing are printed.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "export-redownload",
+    "family": "export",
+    "capability": "Download the same song again",
+    "source_ids": [
+      "download-counting"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Same-song formats do not consume additional song allowances; version identity must be checked.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md"
+  },
+  {
+    "id": "library-search",
+    "family": "library",
+    "capability": "Find and filter saved material",
+    "source_ids": [
+      "studio-library",
+      "mobile-library"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Different library surfaces expose different filters.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "workspaces",
+    "family": "library",
+    "capability": "Organize creation workspaces",
+    "source_ids": [
+      "workspaces"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Organization does not by itself publish or delete a song.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "playlists",
+    "family": "library",
+    "capability": "Collect and sequence songs",
+    "source_ids": [
+      "mobile-library",
+      "playlist-to-album"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "A playlist is not the same object as an album.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "playlist-to-album",
+    "family": "library",
+    "capability": "Convert an eligible playlist into an album",
+    "source_ids": [
+      "playlist-to-album"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "The original playlist remains; only owned songs qualify.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "album-create",
+    "family": "publication",
+    "capability": "Create an album draft",
+    "source_ids": [
+      "album-create"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Check ownership, title, artwork and album type.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "album-sequence",
+    "family": "publication",
+    "capability": "Add and reorder album tracks",
+    "source_ids": [
+      "album-add-songs"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Order can affect the listening experience and can be changed after publication.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "album-publish",
+    "family": "publication",
+    "capability": "Publish an album",
+    "source_ids": [
+      "album-publish",
+      "album-add-songs"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Publishing can make every included unpublished song public.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "album-edit",
+    "family": "publication",
+    "capability": "Edit album presentation",
+    "source_ids": [
+      "album-faq"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Recheck what changes after publication and preserve approved artwork.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "song-link-share",
+    "family": "publication",
+    "capability": "Share a song by link",
+    "source_ids": [
+      "share-song"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Link-only is not a private access-controlled vault.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "song-publication",
+    "family": "publication",
+    "capability": "Make a song public",
+    "source_ids": [
+      "share-song"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Public visibility requires explicit authorization.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "remix-permission",
+    "family": "publication",
+    "capability": "Manage whether others can remix",
+    "source_ids": [
+      "remix-permissions",
+      "remix-monetization"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Permission to remix does not grant permission to monetize another creator's work.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "hooks-post",
+    "family": "publication",
+    "capability": "Post a Hook with song and video",
+    "source_ids": [
+      "hooks"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Preview lyric visibility and the selected song start point.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "cover-art-edit",
+    "family": "publication",
+    "capability": "Revise cover artwork",
+    "source_ids": [
+      "release-notes",
+      "album-publish"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Some album-art behavior is shared across tracks; verify scope before replacing.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "song-trash",
+    "family": "library",
+    "capability": "Move a song to Trash",
+    "source_ids": [
+      "delete-song"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Different from permanent deletion.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "song-restore",
+    "family": "library",
+    "capability": "Restore a trashed song",
+    "source_ids": [
+      "delete-song"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Verify identity and destination.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "song-permanent-delete",
+    "family": "library",
+    "capability": "Permanently delete a song",
+    "source_ids": [
+      "delete-song"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Irreversible destructive action requires explicit approval.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "mobile-create",
+    "family": "mobile",
+    "capability": "Use creation on a mobile device",
+    "source_ids": [
+      "simple-mode",
+      "mobile-index"
+    ],
+    "evidence_classes": [
+      "official-discovery",
+      "official-inherited"
+    ],
+    "scope_and_limit": "Desktop parity for every advanced feature is not established.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "mobile-library",
+    "family": "mobile",
+    "capability": "Browse the mobile library",
+    "source_ids": [
+      "mobile-library"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Do not infer current navigation from old screenshots alone.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "mobile-offline",
+    "family": "mobile",
+    "capability": "Listen to offline playlists",
+    "source_ids": [
+      "release-notes"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Listening cache does not confer export or commercial rights.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/library-albums-mobile-and-publication.md"
+  },
+  {
+    "id": "mobile-subscription",
+    "family": "account",
+    "capability": "Manage store-billed subscriptions",
+    "source_ids": [
+      "mobile-cancel"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Uninstalling the app does not cancel billing.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/rights-credits-and-operating-limits.md"
+  },
+  {
+    "id": "credits-generation",
+    "family": "account",
+    "capability": "Track generation credits",
+    "source_ids": [
+      "plan-credit-pools",
+      "credit-reset"
+    ],
+    "evidence_classes": [
+      "official-inherited"
+    ],
+    "scope_and_limit": "Daily and billing-cycle pools differ.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/rights-credits-and-operating-limits.md"
+  },
+  {
+    "id": "credits-downloads",
+    "family": "account",
+    "capability": "Track song-download allowance",
+    "source_ids": [
+      "download-allowance",
+      "download-counting"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Separate from generation credits and Studio exports.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/rights-credits-and-operating-limits.md"
+  },
+  {
+    "id": "credits-topup",
+    "family": "account",
+    "capability": "Use purchased top-up credits",
+    "source_ids": [
+      "pricing"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Requires active subscription under the current pricing wording.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/rights-credits-and-operating-limits.md"
+  },
+  {
+    "id": "commercial-own-output",
+    "family": "rights",
+    "capability": "Assess commercial eligibility of own work",
+    "source_ids": [
+      "paid-rights",
+      "remix-monetization"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Record eligible paid-download evidence; do not promise copyright ownership.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/rights-credits-and-operating-limits.md"
+  },
+  {
+    "id": "commercial-other-remix",
+    "family": "rights",
+    "capability": "Check another creator's remix",
+    "source_ids": [
+      "remix-monetization"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Current official guidance says not eligible for monetization.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/rights-credits-and-operating-limits.md"
+  },
+  {
+    "id": "input-rights",
+    "family": "rights",
+    "capability": "Review uploaded asset permissions",
+    "source_ids": [
+      "terms"
+    ],
+    "evidence_classes": [
+      "official-current"
+    ],
+    "scope_and_limit": "Technical acceptance does not establish a sufficient license.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/rights-credits-and-operating-limits.md"
+  },
+  {
+    "id": "voice-rights",
+    "family": "rights",
+    "capability": "Review own-voice eligibility",
+    "source_ids": [
+      "voices-setup",
+      "terms"
+    ],
+    "evidence_classes": [
+      "official-current",
+      "official-inherited"
+    ],
+    "scope_and_limit": "No bypass of voice ownership, verification, age or regional rules.",
+    "verified_as_of": "2026-10-08",
+    "account_entitlement": "Confirm current plan, region, rollout and selected action before execution.",
+    "operational_test_status": "not-run",
+    "knowledge_status": "source-documented; exceptions and inherited evidence noted in sources",
+    "knowledge_file": "references/rights-credits-and-operating-limits.md"
+  }
+]

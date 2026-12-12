@@ -1,0 +1,142 @@
+[
+  {
+    "id": "trigger-01",
+    "request": "Suno v6: write a song from this brief.",
+    "should_activate": true,
+    "context_or_reason": "Explicit Suno request.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-02",
+    "request": "Prepare Styles and lyrics for Suno.",
+    "should_activate": true,
+    "context_or_reason": "Suno-ready deliverable.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-03",
+    "request": "Use Suno Studio to replace this bass part.",
+    "should_activate": true,
+    "context_or_reason": "Suno operation.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-04",
+    "request": "Fix one sung word in this Suno track.",
+    "should_activate": true,
+    "context_or_reason": "Suno audio repair.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-05",
+    "request": "Export synchronized stems from Suno.",
+    "should_activate": true,
+    "context_or_reason": "Suno export.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-06",
+    "request": "What can I do with Suno Speech?",
+    "should_activate": true,
+    "context_or_reason": "Suno product.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-07",
+    "request": "Make a loop in Suno Sounds.",
+    "should_activate": true,
+    "context_or_reason": "Suno sound design.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-08",
+    "request": "Continue our Suno song and preserve the approved refrain.",
+    "should_activate": true,
+    "context_or_reason": "Explicit continuing context.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-09",
+    "request": "Correct the SRT for the Suno song we just finished.",
+    "should_activate": true,
+    "context_or_reason": "Project transcript workflow.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-10",
+    "request": "Create a Persona from this Suno song.",
+    "should_activate": true,
+    "context_or_reason": "Suno identity.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-11",
+    "request": "Write a haiku about rain.",
+    "should_activate": false,
+    "context_or_reason": "No Suno context.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-12",
+    "request": "Master this podcast in Reaper.",
+    "should_activate": false,
+    "context_or_reason": "Other audio workflow.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-13",
+    "request": "Compare microphones for streaming.",
+    "should_activate": false,
+    "context_or_reason": "Hardware shopping.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-14",
+    "request": "Compose in Udio.",
+    "should_activate": false,
+    "context_or_reason": "Different music product.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-15",
+    "request": "Fix subtitles for my tax tutorial.",
+    "should_activate": false,
+    "context_or_reason": "Unrelated transcript.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-16",
+    "request": "What is a minor seventh chord?",
+    "should_activate": false,
+    "context_or_reason": "General music theory.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-17",
+    "request": "Build a web audio player in React.",
+    "should_activate": false,
+    "context_or_reason": "Software task.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-18",
+    "request": "Delete duplicate photos.",
+    "should_activate": false,
+    "context_or_reason": "Unrelated library operation.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-19",
+    "request": "Write a song.",
+    "should_activate": false,
+    "context_or_reason": "No explicit or established Suno context; use ordinary creative workflow.",
+    "status": "not-run"
+  },
+  {
+    "id": "trigger-20",
+    "request": "Shorten the second verse.",
+    "should_activate": true,
+    "context_or_reason": "Only when conversation already establishes a Suno project.",
+    "status": "not-run"
+  }
+]

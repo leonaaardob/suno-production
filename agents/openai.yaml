@@ -1,0 +1,6 @@
+interface:
+  display_name: "Suno v6 Producer"
+  short_description: "Compose, repair and finish music with Suno v6"
+  default_prompt: "Use $suno-production to turn my musical brief into production-ready Suno inputs, preserving approved material and verifying only the capabilities needed for this task."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,818 @@
+[
+  {
+    "id": "complete-song",
+    "family": "composition",
+    "title": "Build a complete original song",
+    "inputs": "Approved theme, language, hook, section plan and duration tolerance.",
+    "route": "Prepare separate style, canonical lyrics and exclusions. Generate a small authorized batch under one recorded condition; select for composition before polishing.",
+    "checks": "Meaning, hook, lyric completeness, section contrast and ending all work in the actual audio.",
+    "fallback": "Keep the strongest composition and repair its largest local defect; do not rewrite every input.",
+    "sources": [
+      "own-lyrics",
+      "creative-sliders"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "rapid-sketch",
+    "family": "composition",
+    "title": "Explore an idea without over-specifying it",
+    "inputs": "One clear musical intention and a deliberately loose success criterion.",
+    "route": "Use a Simple request; record any attached references and let the v6 workflow propose an interpretation. Treat it as a sketch, not a release master.",
+    "checks": "The result reveals a usable direction, motif or texture worth developing.",
+    "fallback": "Extract the useful idea into a more explicit Custom brief rather than repeatedly broadening the request.",
+    "sources": [
+      "v6-faq",
+      "simple-mode"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "strict-short-song",
+    "family": "composition",
+    "title": "Deliver a song below a hard duration limit",
+    "inputs": "Maximum duration, tolerance, required message, approved repeated sections.",
+    "route": "Plan a short arrangement with margin. Use the available duration control, then measure the rendered file and make an editorial finish if needed.",
+    "checks": "All required words survive and the complete exported file, including its tail, meets the limit.",
+    "fallback": "Remove duplicated explanation or an unnecessary section before forcing rushed delivery.",
+    "sources": [
+      "song-duration",
+      "crop",
+      "song-editor"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "instrumental-track",
+    "family": "composition",
+    "title": "Create a truly instrumental track",
+    "inputs": "Genre, lead instrument, section map and definition of whether wordless voices are allowed.",
+    "route": "Use the instrumental route and describe instrumental roles. Keep a vocal exclusion separate from ordinary arrangement direction.",
+    "checks": "No disallowed words, choir, humming or vocal-like lead; arrangement still develops.",
+    "fallback": "Isolate and replace the offending section or build the parts separately in Studio.",
+    "sources": [
+      "add-vocals",
+      "exclude",
+      "studio-chat"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "original-beat",
+    "family": "composition",
+    "title": "Make an original beat for a performer",
+    "inputs": "Intended cadence, pulse, bass role, harmonic density and space needed for a future lead.",
+    "route": "Generate an instrumental with explicit rhythmic roles; audition while speaking the intended cadence over it.",
+    "checks": "The groove leaves useful vocal space and transitions do not interrupt the performance.",
+    "fallback": "Simplify competing hooks or generate a more restrained rhythm section.",
+    "sources": [
+      "sounds",
+      "studio-chat"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "reggae-ragga-contrast",
+    "family": "composition",
+    "title": "Create melodic roots choruses with rhythmic verses",
+    "inputs": "Approved original lyrics, language, emotional stance and rhythmic-versus-melodic contrast.",
+    "route": "Describe offbeat accompaniment, bass motion, percussive verse articulation and an open melodic refrain without relying on artist-name strings.",
+    "checks": "Verse and chorus differ musically while the singer, story and pulse remain coherent.",
+    "fallback": "Change one arrangement role or section delivery; avoid adding more genre labels.",
+    "sources": [
+      "own-lyrics",
+      "music-glossary"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "child-safe-heavy-trap",
+    "family": "composition",
+    "title": "Keep heavy production with age-appropriate lyrics",
+    "inputs": "Approved child-safe text, performance language, energy target and forbidden lyrical themes.",
+    "route": "Use dark instrumental color, strong bass and sparse percussion while keeping lyrics playful, confident and appropriate. Do not enroll a child's voice profile.",
+    "checks": "Heavy sound is preserved without adult themes, threats or inappropriate ad-libs.",
+    "fallback": "Repair the lyric/performance issue locally or use a different permitted generated voice.",
+    "sources": [
+      "own-lyrics",
+      "voices-setup"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "duet-call-response",
+    "family": "composition",
+    "title": "Produce a duet or call-and-response arrangement",
+    "inputs": "Two clearly defined musical roles, section ownership and whether distinct identities are mandatory.",
+    "route": "Start with short alternating sections and explicit role labels as soft cues. Audition identity separation before extending the form.",
+    "checks": "Correct role sings each line; exchanges are clear and neither role disappears.",
+    "fallback": "For strict identity routing, produce and arrange separate authorized parts in Studio.",
+    "sources": [
+      "studio-chat",
+      "studio-overview"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "multilingual-song",
+    "family": "composition",
+    "title": "Create an intentionally multilingual song",
+    "inputs": "Canonical text per language, language ownership by section, pronunciation targets.",
+    "route": "Use a clear section map and minimize simultaneous language/performance experiments. Test the hardest phrase first.",
+    "checks": "No unintended translation, skipped words or arbitrary language switching.",
+    "fallback": "Repair a localized passage or simplify the code-switch boundary.",
+    "sources": [
+      "own-lyrics",
+      "replace-section"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "jingle",
+    "family": "short-form",
+    "title": "Create a short brand jingle",
+    "inputs": "Original brand wording, pronunciation, target duration and required final phrase.",
+    "route": "Compose one memorable motif, minimal setup and a deliberate ending; leave margin for delivery timing.",
+    "checks": "Brand name is exact, hook is recognizable, final file meets duration and rights requirements.",
+    "fallback": "Replace only the name phrase or make a deterministic final edit.",
+    "sources": [
+      "own-lyrics",
+      "crop"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "cinematic-cue",
+    "family": "short-form",
+    "title": "Build a cue around picture events",
+    "inputs": "Owned/authorized picture or a timecoded event list, emotional arc and hit points.",
+    "route": "Use v6 visual input for broad inspiration; use Studio arrangement for exact starts, transitions and endings.",
+    "checks": "Musical changes serve the actual events and do not merely resemble the picture's mood.",
+    "fallback": "Generate separate sections and align them editorially; do not promise prompt-locked timecodes.",
+    "sources": [
+      "v6-launch",
+      "studio-clips"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "sonic-logo",
+    "family": "short-form",
+    "title": "Design a sonic logo",
+    "inputs": "Brand attributes, intended length, tonal versus noise-based identity and delivery variants.",
+    "route": "Create a short motif or sound gesture, then edit the attack/tail. Compare at ordinary device volume.",
+    "checks": "Recognizable shape, clean ending, no unintended extra musical section.",
+    "fallback": "Use a One Shot or MIDI motif with controlled synthesis instead of a full-song generation.",
+    "sources": [
+      "sounds",
+      "studio-midi",
+      "studio-wavetable"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "ambience",
+    "family": "short-form",
+    "title": "Generate an environmental sound bed",
+    "inputs": "Audible events, perspective, density, whether speech/music is allowed and required continuity.",
+    "route": "Describe constituent sounds in Sounds, audition for accidental musical content, and build a longer bed through careful arrangement if needed.",
+    "checks": "Believable continuity, no unwanted intelligible speech and no conspicuous repeated event.",
+    "fallback": "Use smaller event layers and arrange them rather than requesting an entire scene at once.",
+    "sources": [
+      "sounds",
+      "studio-clips"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "seamless-loop",
+    "family": "short-form",
+    "title": "Make a loop suitable for repeated playback",
+    "inputs": "Pulse, intended bar count, role, key if relevant and seam tolerance.",
+    "route": "Generate in Loop mode; verify actual tempo and length; trim and test repeated playback in a project.",
+    "checks": "At least three joins are free of clicks, double attacks, dropped beats or ending gestures.",
+    "fallback": "Rebuild the seam or generate a simpler pattern with less terminal variation.",
+    "sources": [
+      "sounds",
+      "studio-clips"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "one-shot",
+    "family": "short-form",
+    "title": "Create an isolated sound event",
+    "inputs": "Material/source, attack, decay, perspective and unwanted additional events.",
+    "route": "Use One Shot with a concise event description; preserve the best candidate and trim only unintended silence.",
+    "checks": "One intended event, useful onset and tail, safe level and no unrelated backing.",
+    "fallback": "Simplify the source description or extract a usable event from a longer candidate.",
+    "sources": [
+      "sounds"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "speech-script",
+    "family": "spoken-audio",
+    "title": "Produce a script-first spoken piece",
+    "inputs": "Canonical script, delivery language, pronunciation targets, accompaniment and runtime requirement.",
+    "route": "Inspect current Speech controls, test a representative passage, then produce the full reading under recorded settings.",
+    "checks": "Exact words, acceptable accent/pacing, intelligibility and measured duration.",
+    "fallback": "Shorten or split the script and arrange accepted passages; keep unverified controls explicit.",
+    "sources": [
+      "speech-launch",
+      "speech-ui"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "poetry-with-score",
+    "family": "spoken-audio",
+    "title": "Set an original poem to music",
+    "inputs": "Approved poem, emotional progression and whether rhythmic speech or narration is intended.",
+    "route": "Compare a Speech interpretation with a music-workflow spoken-word sketch only when both are authorized; evaluate different objectives separately.",
+    "checks": "The poem's meaning and cadence survive, and the accompaniment supports rather than masks it.",
+    "fallback": "Retain a strong reading and arrange a more restrained bed around it.",
+    "sources": [
+      "speech-launch",
+      "studio-chat"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "demo-development",
+    "family": "references",
+    "title": "Develop a recorded demo",
+    "inputs": "Authorized recording, intended song structure and explicit preserved elements.",
+    "route": "Keep a raw original, upload a representative passage, and choose Cover, Extend or a Studio arrangement according to the invariant.",
+    "checks": "The original musical contribution remains recognizable and unwanted recording defects do not dominate.",
+    "fallback": "Separate melody, rhythm and voice references instead of conditioning on one noisy full demo.",
+    "sources": [
+      "audio-uploads-legacy",
+      "covers-legacy",
+      "extend"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "hummed-melody",
+    "family": "references",
+    "title": "Turn a hummed melody into an arrangement",
+    "inputs": "Owned melody guide, desired instrument realization, rhythm and harmonic context.",
+    "route": "Use the guide as melody reference; for exact note work, transcribe to MIDI and correct it before generating a realization.",
+    "checks": "Contour, important pitches and phrasing match the intended tune.",
+    "fallback": "Edit the MIDI or record a clearer guide rather than increasing influence blindly.",
+    "sources": [
+      "studio-overview",
+      "studio-midi"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "beatbox-guide",
+    "family": "references",
+    "title": "Turn a beatbox rhythm into production",
+    "inputs": "Owned rhythmic guide and explicit map of sounds to drum roles.",
+    "route": "Establish one-reference adherence with a minimal style brief, then compare an audio-influence condition if exposed.",
+    "checks": "The intended rhythmic pattern survives, not merely the genre or energy.",
+    "fallback": "Transcribe/program the pattern and arrange around it; report model-specific failure without universal claims.",
+    "sources": [
+      "community-beatbox",
+      "creative-sliders",
+      "studio-midi"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "own-voice-setup",
+    "family": "identity",
+    "title": "Create a verified own-voice profile",
+    "inputs": "Adult user's own authorized voice, eligibility, clean representative recording.",
+    "route": "Follow the current enrollment and verification flow, keep the source private as intended, then test a short diagnostic lyric.",
+    "checks": "Verification passes legitimately and the generated identity is useful across representative phrases.",
+    "fallback": "Improve source quality or choose an ordinary generated voice; never bypass ownership verification.",
+    "sources": [
+      "voices-setup",
+      "voice-tips"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "persona-continuity",
+    "family": "identity",
+    "title": "Reuse a recurring synthetic singer",
+    "inputs": "Accepted source track, intended style continuity and explicit privacy setting.",
+    "route": "Select/save the relevant Persona where exposed and keep contradictory style direction out of the baseline test.",
+    "checks": "Timbre, articulation and register behavior remain recognizable, not just average pitch.",
+    "fallback": "Choose a better source or separate voice/style goals; retain the accepted original.",
+    "sources": [
+      "personas",
+      "voices-faq"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "album-identity",
+    "family": "identity",
+    "title": "Maintain coherence across a set of songs",
+    "inputs": "Approved sonic identity, intentional exceptions and diagnostic listening references.",
+    "route": "Choose the relevant identity mechanism rather than enabling all of them; test each new song against the same identity criteria.",
+    "checks": "Coherence without repetitive arrangements or accidental imitation of one reference track.",
+    "fallback": "Revise the identity record or one song's arrangement, not the entire catalog.",
+    "sources": [
+      "personas",
+      "inspire",
+      "custom-models",
+      "my-taste"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "custom-model-curation",
+    "family": "identity",
+    "title": "Prepare a Custom Model collection",
+    "inputs": "At least the documented minimum of owned songs, clear shared identity and a holdout brief.",
+    "route": "Curate coherent representatives, create the model under the permitted plan and compare new outputs against a baseline.",
+    "checks": "Useful identity transfer to a fresh task; no claim of exact copying or guaranteed improvement.",
+    "fallback": "Improve curation or use simpler Persona/Inspo references; preserve the source catalog.",
+    "sources": [
+      "custom-models"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "playlist-inspiration",
+    "family": "identity",
+    "title": "Use a playlist as a stylistic reference",
+    "inputs": "A small coherent playlist of the creator's own music and a new original brief.",
+    "route": "Use Inspire/Inspo and give the playlist one role: shared atmosphere, tempo tendency or arrangement identity.",
+    "checks": "The new song fits the intended family without copying an existing lyric or melody.",
+    "fallback": "Remove outliers or reduce the reference set.",
+    "sources": [
+      "inspire"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "add-vocal",
+    "family": "transformation",
+    "title": "Add a lead to an instrumental",
+    "inputs": "Authorized backing, approved lyrics, singer direction and backing-preservation requirement.",
+    "route": "Use Add Vocals where available, record the audio-strength condition and describe the full intended song context.",
+    "checks": "Words and cadence fit; backing changes stay within the allowed tolerance.",
+    "fallback": "Keep the backing in Studio and arrange a separate approved vocal part.",
+    "sources": [
+      "add-vocals",
+      "studio-chat"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "add-backing",
+    "family": "transformation",
+    "title": "Build accompaniment around a vocal",
+    "inputs": "Authorized vocal performance, pulse/harmony intent and exact-preservation requirement.",
+    "route": "Inspect the exposed Add Instrumentals route or keep the vocal in Studio and generate accompanying parts.",
+    "checks": "Original vocal timing and identity remain acceptable; backing supports the phrasing.",
+    "fallback": "Use independently arranged parts when generative transformation changes the vocal too much.",
+    "sources": [
+      "pricing",
+      "studio-chat"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "style-cover",
+    "family": "transformation",
+    "title": "Restyle an owned song",
+    "inputs": "Source song, target genre, preserved melodic elements and permitted degree of change.",
+    "route": "Create a Cover or a scoped v6 transformation; keep the source as the comparison reference.",
+    "checks": "The intended musical identity survives while the new style is genuinely audible.",
+    "fallback": "Change one style layer or use a stem-level rearrangement.",
+    "sources": [
+      "covers-legacy",
+      "v6-launch"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "multi-source-mashup",
+    "family": "transformation",
+    "title": "Combine authorized musical ideas",
+    "inputs": "Permission for every source and a role assignment for each: rhythm, melody, voice or texture.",
+    "route": "Begin with a clear multi-input request; move to Studio assembly when exact source placement matters.",
+    "checks": "Each intended role is audible, sources do not conflict, and provenance remains clear.",
+    "fallback": "Validate sources one at a time and simplify the combination.",
+    "sources": [
+      "v6-launch",
+      "terms"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "new-ending",
+    "family": "editing",
+    "title": "Replace or continue an ending",
+    "inputs": "Accepted song, preferred handoff point, final lyric and resolution intention.",
+    "route": "Extend from a musically useful boundary, audition alternatives, then assemble the chosen whole song.",
+    "checks": "No repeated text, abrupt timbre switch, missing resolution or overlong tail.",
+    "fallback": "Move the boundary or arrange a shorter ending from accepted material.",
+    "sources": [
+      "extend"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "one-word-repair",
+    "family": "editing",
+    "title": "Correct one sung word without rewriting the song",
+    "inputs": "Canonical word, exact occurrence/time range, accepted melody and surrounding phrase.",
+    "route": "Use the smallest available local lyric edit or Replace Section; audition the phrase and both joins.",
+    "checks": "Correct word, preserved meaning, acceptable melody and no new boundary defect.",
+    "fallback": "Use a slightly broader phrase span or another take; do not overwrite the canonical lyrics.",
+    "sources": [
+      "replace-section",
+      "v6-launch"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "section-rewrite",
+    "family": "editing",
+    "title": "Change one verse or chorus",
+    "inputs": "Selected section, approved new lyrics and explicit unchanged neighboring sections.",
+    "route": "Duplicate/preserve the accepted version, select the range, generate candidates and commit only after contextual audition.",
+    "checks": "New content works and both transitions remain musically natural.",
+    "fallback": "Adjust range/context or arrange an alternative section in Studio.",
+    "sources": [
+      "replace-section",
+      "song-editor"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "radio-edit",
+    "family": "editing",
+    "title": "Create a shorter editorial version",
+    "inputs": "Approved long version, required content and exact delivery limit.",
+    "route": "Remove redundant sections or shorten instrumental passages with deterministic arrangement edits where possible; rebuild transitions as needed.",
+    "checks": "Story and hook survive; no clipped words, orphaned buildup or awkward key/tempo jump.",
+    "fallback": "Produce a dedicated short arrangement rather than excessively compressing time.",
+    "sources": [
+      "crop",
+      "song-editor",
+      "studio-clips"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "remaster-candidate",
+    "family": "editing",
+    "title": "Compare a restrained remaster",
+    "inputs": "Accepted source, specific audible defect and allowed variation.",
+    "route": "Start with a lower variation candidate; compare words, performance and balance at matched levels before escalating strength.",
+    "checks": "Target issue improves without unacceptable changes elsewhere.",
+    "fallback": "Use stems/effects for a mix-only problem rather than more generative remastering.",
+    "sources": [
+      "remaster"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "targeted-stem",
+    "family": "studio",
+    "title": "Extract a useful isolated part",
+    "inputs": "Source mix, audible target instrument and intended edit.",
+    "route": "Choose the appropriate separation mode and confirm its cost; audition target, complement and reconstructed context.",
+    "checks": "Part is usable with acceptable bleed and preserved attacks.",
+    "fallback": "Use a different target/mode or keep the mix if separation damages the musical role.",
+    "sources": [
+      "advanced-stems"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "replace-instrument",
+    "family": "studio",
+    "title": "Replace one instrument while preserving the song",
+    "inputs": "Accepted arrangement, target part and new instrumental role.",
+    "route": "Separate or select the part, keep other tracks fixed, and generate an alternate in a take lane.",
+    "checks": "Timing, harmony and arrangement remain compatible; no original-plus-replacement duplication.",
+    "fallback": "Reduce transformation scope or manually arrange a generated phrase.",
+    "sources": [
+      "advanced-stems",
+      "studio-chat",
+      "studio-takes"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "audio-to-midi",
+    "family": "studio",
+    "title": "Transcribe a musical idea to editable notes",
+    "inputs": "Authorized audio, intended melody/chord role and accuracy requirement.",
+    "route": "Use the documented audio-to-MIDI route, inspect the piano roll and correct against the source before reusing it.",
+    "checks": "Correct octave, onset, duration, note count and harmony.",
+    "fallback": "Use a cleaner monophonic guide or manually compose uncertain notes.",
+    "sources": [
+      "studio-overview",
+      "studio-midi"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "midi-to-audio",
+    "family": "studio",
+    "title": "Realize edited notes as generated audio",
+    "inputs": "Verified MIDI phrase, instrument/style direction and preservation tolerance.",
+    "route": "Generate an audio interpretation through the current Chat/generation workflow; retain MIDI as the canonical musical intention.",
+    "checks": "Important pitches, rhythm and section length survive the realization.",
+    "fallback": "Simplify the phrase or use the built-in instrument playback when exactness dominates.",
+    "sources": [
+      "studio-overview",
+      "studio-chat"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "wavetable-patch",
+    "family": "studio",
+    "title": "Design a reusable synth sound",
+    "inputs": "Audible role, envelope, movement, register and stereo requirement.",
+    "route": "Build in stages from source waveform through filter/envelope/modulation; save an accepted patch.",
+    "checks": "Useful tone across the intended range, controlled level and intentional note-to-note variation.",
+    "fallback": "Remove unnecessary modulation and rebuild from a simpler source.",
+    "sources": [
+      "studio-wavetable"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "custom-effect",
+    "family": "studio",
+    "title": "Build a native custom effect",
+    "inputs": "Desired processing behavior, exposed controls, restrained defaults and output-safety requirement.",
+    "route": "Request the effect in Chat, test on a duplicate/low-level clip, compare bypass and save only after acceptance.",
+    "checks": "Stable playback, useful controls, safe peaks and a level-matched benefit.",
+    "fallback": "Use a native factory effect or simplify the requested processor.",
+    "sources": [
+      "studio-effects"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "vocal-mix",
+    "family": "studio",
+    "title": "Make an accepted vocal intelligible",
+    "inputs": "Approved performance, problem time ranges and competing instrument roles.",
+    "route": "Diagnose level, masking and space; make small level/EQ/dynamics changes before regenerating performance.",
+    "checks": "Words remain clear in the full mix at normal listening volume.",
+    "fallback": "Repair a localized performance defect separately from the mix.",
+    "sources": [
+      "eq-guide",
+      "compression-guide",
+      "studio-automation"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "sidechain-groove",
+    "family": "studio",
+    "title": "Create deliberate rhythmic ducking",
+    "inputs": "Detector source, target track, groove and desired subtle or obvious pumping.",
+    "route": "Configure the available sidechain processor and adjust response while listening to the intended beat relationship.",
+    "checks": "Detector actually controls the target; groove is useful without unexpected level collapse.",
+    "fallback": "Use volume automation for a controlled pattern if routing is unclear.",
+    "sources": [
+      "compression-guide",
+      "studio-automation"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "section-automation",
+    "family": "studio",
+    "title": "Create a controlled section lift",
+    "inputs": "Accepted arrangement, target parameter and start/end boundaries.",
+    "route": "Draw a small number of purposeful automation changes and audition the surrounding section.",
+    "checks": "Lift is audible without clicks, unintended jumps or loss of vocal clarity.",
+    "fallback": "Simplify the curve or adjust the arrangement instead of automating every parameter.",
+    "sources": [
+      "studio-automation"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "timing-repair",
+    "family": "studio",
+    "title": "Correct drift or offset",
+    "inputs": "Known intended pulse, selected clip and accepted performance character.",
+    "route": "Determine constant offset versus internal drift; move first, warp only necessary points, then compare across the song.",
+    "checks": "Alignment improves without damaging groove, consonants or transients.",
+    "fallback": "Regenerate the problematic part against stronger context or use a shorter phrase.",
+    "sources": [
+      "studio-clips",
+      "tempo-drift-archive"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "final-delivery",
+    "family": "delivery",
+    "title": "Export an approved production package",
+    "inputs": "Accepted version, destination requirements, exact file set and authorized download route.",
+    "route": "Verify tracks/range, export the correct mix/stems/MIDI, reopen files and record provenance and format.",
+    "checks": "Correct content, timing, file metadata, alignment and permitted use.",
+    "fallback": "Fix the export configuration; never claim file conversion restored lost source fidelity.",
+    "sources": [
+      "studio-export",
+      "download-formats",
+      "download-counting"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "album-release",
+    "family": "delivery",
+    "title": "Publish an approved album",
+    "inputs": "Approved own-song selection, order, metadata, artwork and explicit publication authorization.",
+    "route": "Create/assemble the draft, audit every included track's visibility, then review the final publication confirmation.",
+    "checks": "Only authorized material becomes public; sequence and artwork are correct.",
+    "fallback": "Share a draft link for review instead of publishing prematurely.",
+    "sources": [
+      "album-create",
+      "album-add-songs",
+      "album-publish"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "hook-presentation",
+    "family": "delivery",
+    "title": "Prepare a short-form Hook",
+    "inputs": "Approved song segment, authorized video, lyric display choice and posting authorization.",
+    "route": "Set the segment start, attach the video, inspect words and presentation, then post only when approved.",
+    "checks": "Correct moment, clear lyric display and no unintended visibility change.",
+    "fallback": "Keep a draft or adjust the segment without regenerating accepted music.",
+    "sources": [
+      "hooks"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "karaoke-backing",
+    "family": "delivery",
+    "title": "Create a karaoke or instrumental version",
+    "inputs": "Authorized source, tolerance for residual vocals and intended live/practice use.",
+    "route": "Extract an appropriate complement or arrange an instrumental version, keeping the accepted original separate.",
+    "checks": "No disruptive vocal residue; backing remains musically complete and aligned.",
+    "fallback": "Generate/arrange a fresh backing rather than promising perfect source separation.",
+    "sources": [
+      "advanced-stems",
+      "studio-chat"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "v6-migration",
+    "family": "maintenance",
+    "title": "Requalify a pre-v6 project",
+    "inputs": "Original audio, old prompt/settings, reference profiles and required invariants.",
+    "route": "Preserve the historical render; create a current-model test and compare a fixed diagnostic section before migrating more work.",
+    "checks": "Known changes are recorded, and old assets remain recoverable.",
+    "fallback": "Keep the historical master and use v6 only for isolated new material.",
+    "sources": [
+      "v6-faq",
+      "model-picker"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "reference-analysis",
+    "family": "maintenance",
+    "title": "Translate a musical reference into a production brief",
+    "inputs": "User-provided authorized reference and a precise statement of what they like or dislike.",
+    "route": "Describe rhythm, roles, voice, harmony, structure and production without copying lyrics or claiming inaccessible audio was heard.",
+    "checks": "The brief captures the intended attributes and explicitly separates observations from guesses.",
+    "fallback": "Request the actual audio or a clearer description rather than fabricating analysis from a title.",
+    "sources": [
+      "music-glossary"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  },
+  {
+    "id": "subtitle-word-repair",
+    "family": "maintenance",
+    "title": "Correct detected lyric words without rewriting the song",
+    "inputs": "Canonical lyrics, actual transcript/subtitles and explicit edit scope.",
+    "route": "Compare detected words with the approved text and audio; change only the authorized lexical errors.",
+    "checks": "No unauthorized timing, punctuation, segmentation or content edits; output matches the requested scope.",
+    "fallback": "List ambiguous detections for review instead of inventing missing phrases.",
+    "sources": [
+      "own-lyrics"
+    ],
+    "evidence": "proposed-workflow",
+    "execution_status": "not-run",
+    "version_scope": "Suno v6 platform snapshot 2026-10-08"
+  }
+]

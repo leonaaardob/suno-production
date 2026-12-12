@@ -1,0 +1,464 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "session_id",
+    "created_at",
+    "mode",
+    "operation_status",
+    "inspection_status",
+    "acceptance_status",
+    "request",
+    "environment",
+    "authorization",
+    "assets",
+    "inputs",
+    "controls",
+    "original_prompt",
+    "effective_prompt",
+    "operations",
+    "costs",
+    "evaluation",
+    "outputs",
+    "rights_evidence",
+    "sources_used",
+    "unresolved_items"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "session_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "draft",
+        "inspect",
+        "execute"
+      ]
+    },
+    "operation_status": {
+      "enum": [
+        "not-submitted",
+        "authorized",
+        "submitted",
+        "completed",
+        "failed",
+        "unknown"
+      ]
+    },
+    "inspection_status": {
+      "enum": [
+        "not-inspected",
+        "partially-inspected",
+        "inspected"
+      ]
+    },
+    "acceptance_status": {
+      "enum": [
+        "pending",
+        "accepted",
+        "rejected"
+      ]
+    },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "deliverable",
+        "creative_language",
+        "audience",
+        "target_duration_seconds",
+        "duration_tolerance_seconds",
+        "hard_max_seconds",
+        "canonical_text",
+        "preserve",
+        "change"
+      ],
+      "properties": {
+        "deliverable": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "creative_language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "audience": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "target_duration_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "duration_tolerance_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "hard_max_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "canonical_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "preserve": {
+          "type": "array"
+        },
+        "change": {
+          "type": "array"
+        }
+      }
+    },
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "surface",
+        "model",
+        "plan",
+        "capabilities_verified_at",
+        "integration"
+      ],
+      "properties": {
+        "surface": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "plan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "capabilities_verified_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "integration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requested_operations",
+        "max_operations",
+        "max_generation_credits",
+        "max_song_downloads",
+        "publish",
+        "purchase",
+        "voice_enrollment",
+        "permanent_delete"
+      ],
+      "properties": {
+        "requested_operations": {
+          "type": "array"
+        },
+        "max_operations": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "max_generation_credits": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "max_song_downloads": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "publish": {
+          "type": "boolean"
+        },
+        "purchase": {
+          "type": "boolean"
+        },
+        "voice_enrollment": {
+          "type": "boolean"
+        },
+        "permanent_delete": {
+          "type": "boolean"
+        }
+      }
+    },
+    "assets": {
+      "type": "array"
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "styles",
+        "lyrics_or_script",
+        "exclude",
+        "references",
+        "selected_ranges"
+      ],
+      "properties": {
+        "styles": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lyrics_or_script": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exclude": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "references": {
+          "type": "array"
+        },
+        "selected_ranges": {
+          "type": "array"
+        }
+      }
+    },
+    "controls": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "original_prompt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "effective_prompt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "operations": {
+      "type": "array"
+    },
+    "costs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "quoted_generation_credits",
+        "actual_generation_credits",
+        "song_downloads_consumed"
+      ],
+      "properties": {
+        "quoted_generation_credits": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "actual_generation_credits": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "song_downloads_consumed": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "criteria",
+        "observations",
+        "measurements",
+        "regressions",
+        "waivers",
+        "accepted_take_id"
+      ],
+      "properties": {
+        "criteria": {
+          "type": "array"
+        },
+        "observations": {
+          "type": "array"
+        },
+        "measurements": {
+          "type": "array"
+        },
+        "regressions": {
+          "type": "array"
+        },
+        "waivers": {
+          "type": "array"
+        },
+        "accepted_take_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "outputs": {
+      "type": "array"
+    },
+    "rights_evidence": {
+      "type": "array"
+    },
+    "sources_used": {
+      "type": "array"
+    },
+    "unresolved_items": {
+      "type": "array"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:suno-production:session:1.0.0",
+  "title": "Suno production session",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "acceptance_status": {
+            "const": "accepted"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "inspection_status": {
+            "enum": [
+              "partially-inspected",
+              "inspected"
+            ]
+          }
+        },
+        "anyOf": [
+          {
+            "properties": {
+              "evaluation": {
+                "properties": {
+                  "accepted_take_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          },
+          {
+            "properties": {
+              "outputs": {
+                "minItems": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "acceptance_status": {
+            "const": "accepted"
+          },
+          "inspection_status": {
+            "const": "partially-inspected"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evaluation": {
+            "properties": {
+              "waivers": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "execute"
+          },
+          "acceptance_status": {
+            "const": "accepted"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "operation_status": {
+            "const": "completed"
+          }
+        }
+      }
+    }
+  ]
+}

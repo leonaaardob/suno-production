@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "parent_id": null,
+  "export_route": null,
+  "inspection_status": "not-inspected",
+  "files": [],
+  "alignment": {
+    "common_origin_verified": false,
+    "duration_match_verified": false
+  },
+  "unresolved_items": []
+}

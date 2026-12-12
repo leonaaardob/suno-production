@@ -1,0 +1,18 @@
+{
+  "name": "suno-production",
+  "version": "1.0.0",
+  "knowledge_snapshot": "2026-10-08",
+  "source_count": 102,
+  "feature_count": 161,
+  "claim_count": 62,
+  "workflow_count": 51,
+  "prompt_template_count": 32,
+  "knowledge_module_count": 11,
+  "workflow_family_count": 10,
+  "corpus_behavior_case_count": 72,
+  "skill_behavior_case_count": 24,
+  "trigger_case_count": 20,
+  "product_experiment_count": 18,
+  "live_execution_integration": "not-bundled",
+  "host_installation": "not-performed"
+}

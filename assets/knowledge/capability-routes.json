@@ -1,0 +1,2103 @@
+[
+  {
+    "capability_id": "model-core",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "model-wild",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "model-mini",
+    "workflow_ids": [
+      "rapid-sketch"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "model-selection",
+    "workflow_ids": [
+      "complete-song",
+      "rapid-sketch"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "older-song-iteration",
+    "workflow_ids": [
+      "v6-migration"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-maintenance.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "simple-mode",
+    "workflow_ids": [
+      "rapid-sketch"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "custom-fields",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "user-lyrics",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/prompting-lyrics-and-musical-direction.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Prepare or revise canonical lyrics before rendering."
+  },
+  {
+    "capability_id": "instrumental-generation",
+    "workflow_ids": [
+      "instrumental-track"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "multimodal-text",
+    "workflow_ids": [
+      "reference-analysis",
+      "demo-development"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-maintenance.md",
+      "references/workflows-references.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Verify reference role and asset permissions."
+  },
+  {
+    "capability_id": "multimodal-audio",
+    "workflow_ids": [
+      "reference-analysis",
+      "demo-development"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-maintenance.md",
+      "references/workflows-references.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Verify reference role and asset permissions."
+  },
+  {
+    "capability_id": "multimodal-image",
+    "workflow_ids": [
+      "reference-analysis"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-maintenance.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Verify reference role and asset permissions."
+  },
+  {
+    "capability_id": "multimodal-video",
+    "workflow_ids": [
+      "cinematic-cue"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-short-form.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Verify reference role and asset permissions."
+  },
+  {
+    "capability_id": "multisong-reference",
+    "workflow_ids": [
+      "multi-source-mashup"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-transformation.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Verify reference role and asset permissions."
+  },
+  {
+    "capability_id": "playlist-reference",
+    "workflow_ids": [
+      "playlist-inspiration"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Verify reference role and asset permissions."
+  },
+  {
+    "capability_id": "variety-control",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "weirdness-control",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "style-influence",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "audio-influence",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "max-mode",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "duration-target",
+    "workflow_ids": [
+      "strict-short-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "generation-duration",
+    "workflow_ids": [
+      "strict-short-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "New creation; inspect model and creation surface."
+  },
+  {
+    "capability_id": "exclude-field",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "vocal-gender",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "lyric-co-writing",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/prompting-lyrics-and-musical-direction.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Prepare or revise canonical lyrics before rendering."
+  },
+  {
+    "capability_id": "lyric-writing-style",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/prompting-lyrics-and-musical-direction.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Prepare or revise canonical lyrics before rendering."
+  },
+  {
+    "capability_id": "lyric-variants",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/prompting-lyrics-and-musical-direction.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Prepare or revise canonical lyrics before rendering."
+  },
+  {
+    "capability_id": "word-level-edit",
+    "workflow_ids": [
+      "one-word-repair"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "section-language-edit",
+    "workflow_ids": [
+      "section-rewrite"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "replace-section",
+    "workflow_ids": [
+      "section-rewrite"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "extend-song",
+    "workflow_ids": [
+      "new-ending"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "assemble-whole-song",
+    "workflow_ids": [
+      "new-ending"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "crop-song",
+    "workflow_ids": [
+      "radio-edit"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "editor-fades",
+    "workflow_ids": [
+      "radio-edit",
+      "new-ending"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "editor-add-section",
+    "workflow_ids": [
+      "section-rewrite"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "editor-reorder",
+    "workflow_ids": [
+      "radio-edit"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "cover-song",
+    "workflow_ids": [
+      "style-cover"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-transformation.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "reuse-prompt",
+    "workflow_ids": [
+      "complete-song"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-composition.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "remaster-song",
+    "workflow_ids": [
+      "remaster-candidate"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "remaster-variation",
+    "workflow_ids": [
+      "remaster-candidate"
+    ],
+    "knowledge_file": "references/models-modes-and-controls.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual controls; vary one dimension for comparisons."
+  },
+  {
+    "capability_id": "add-vocals",
+    "workflow_ids": [
+      "add-vocal"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-transformation.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "add-instrumental",
+    "workflow_ids": [
+      "add-backing"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-transformation.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "mashup",
+    "workflow_ids": [
+      "multi-source-mashup"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-transformation.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "sample-isolate-build",
+    "workflow_ids": [
+      "demo-development"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-references.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "remix-speed",
+    "workflow_ids": [
+      "timing-repair"
+    ],
+    "knowledge_file": "references/audio-references-remix-and-editing.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Protect the parent and select the smallest edit scope."
+  },
+  {
+    "capability_id": "inspire-playlist",
+    "workflow_ids": [
+      "playlist-inspiration"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "persona-create",
+    "workflow_ids": [
+      "persona-continuity"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "persona-use",
+    "workflow_ids": [
+      "persona-continuity"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "voice-create",
+    "workflow_ids": [
+      "own-voice-setup"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "voice-verification",
+    "workflow_ids": [
+      "own-voice-setup"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "voice-conditioning",
+    "workflow_ids": [
+      "own-voice-setup"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "custom-model-create",
+    "workflow_ids": [
+      "custom-model-curation"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "custom-model-migration",
+    "workflow_ids": [
+      "v6-migration"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-maintenance.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "my-taste",
+    "workflow_ids": [
+      "album-identity"
+    ],
+    "knowledge_file": "references/voices-personas-and-musical-identity.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect the actual identity asset and model compatibility."
+  },
+  {
+    "capability_id": "sounds-one-shot",
+    "workflow_ids": [
+      "one-shot"
+    ],
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md",
+    "workflow_files": [
+      "references/workflows-short-form.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Choose event or repeating sound; check actual audio."
+  },
+  {
+    "capability_id": "sounds-loop",
+    "workflow_ids": [
+      "seamless-loop"
+    ],
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md",
+    "workflow_files": [
+      "references/workflows-short-form.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Choose event or repeating sound; check actual audio."
+  },
+  {
+    "capability_id": "sounds-tempo-key",
+    "workflow_ids": [
+      "seamless-loop"
+    ],
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md",
+    "workflow_files": [
+      "references/workflows-short-form.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Choose event or repeating sound; check actual audio."
+  },
+  {
+    "capability_id": "speech-generate",
+    "workflow_ids": [
+      "speech-script"
+    ],
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md",
+    "workflow_files": [
+      "references/workflows-spoken-audio.md"
+    ],
+    "route_status": "verification-required",
+    "verification_gap": "Authenticated Speech controls, limits, prices and availability are not verified in this corpus.",
+    "execution_note": "Verify the current Speech surface, limits and voice options."
+  },
+  {
+    "capability_id": "speech-direction",
+    "workflow_ids": [
+      "speech-script"
+    ],
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md",
+    "workflow_files": [
+      "references/workflows-spoken-audio.md"
+    ],
+    "route_status": "verification-required",
+    "verification_gap": "Speech markup and per-voice delivery controls must be inspected; do not inherit music tags.",
+    "execution_note": "Verify the current Speech surface, limits and voice options."
+  },
+  {
+    "capability_id": "speech-delivery",
+    "workflow_ids": [
+      "speech-script",
+      "final-delivery"
+    ],
+    "knowledge_file": "references/sounds-speech-and-non-song-audio.md",
+    "workflow_files": [
+      "references/workflows-delivery.md",
+      "references/workflows-spoken-audio.md"
+    ],
+    "route_status": "verification-required",
+    "verification_gap": "Speech format and delivery limits must be inspected on the current surface.",
+    "execution_note": "Verify the current Speech surface, limits and voice options."
+  },
+  {
+    "capability_id": "studio-project",
+    "workflow_ids": [
+      "replace-instrument",
+      "complete-song"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-composition.md",
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-chat",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-chat-history",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-chat-arrangement",
+    "workflow_ids": [
+      "section-rewrite",
+      "section-automation"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-editing.md",
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-chat-generate",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-takes",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-take-feedback",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-commit-take",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-library",
+    "workflow_ids": [
+      "demo-development"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-references.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-audio-import",
+    "workflow_ids": [
+      "demo-development"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-references.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-record-audio",
+    "workflow_ids": [
+      "demo-development"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-references.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-record-preroll",
+    "workflow_ids": [
+      "demo-development"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-references.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-latency",
+    "workflow_ids": [
+      "timing-repair"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-tempo-meter",
+    "workflow_ids": [
+      "timing-repair"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-loop",
+    "workflow_ids": [
+      "seamless-loop"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-short-form.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-reverse",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-warp",
+    "workflow_ids": [
+      "timing-repair"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-quantize",
+    "workflow_ids": [
+      "timing-repair"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-pitch",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-formant",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-speed",
+    "workflow_ids": [
+      "timing-repair"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-gain",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-clip-split",
+    "workflow_ids": [
+      "section-rewrite"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-editing.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-lineage",
+    "workflow_ids": [
+      "replace-instrument"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "studio-dry",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/studio-arrangement-recording-and-chat.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect project, selection, track and native operation before editing."
+  },
+  {
+    "capability_id": "midi-import",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-record",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-piano-roll",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-velocity",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-quantize",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-chords",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-arpeggiator",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-computer-keyboard",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-controller",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-learn",
+    "workflow_ids": [
+      "audio-to-midi",
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "audio-to-midi",
+    "workflow_ids": [
+      "audio-to-midi"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-to-audio",
+    "workflow_ids": [
+      "midi-to-audio"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "midi-export",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Work on selected MIDI/audio material; do not promise exact transcription."
+  },
+  {
+    "capability_id": "synth-wavetable",
+    "workflow_ids": [
+      "wavetable-patch"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Preserve the project and audition a versioned patch."
+  },
+  {
+    "capability_id": "synth-oscillators",
+    "workflow_ids": [
+      "wavetable-patch"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Preserve the project and audition a versioned patch."
+  },
+  {
+    "capability_id": "synth-unison",
+    "workflow_ids": [
+      "wavetable-patch"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Preserve the project and audition a versioned patch."
+  },
+  {
+    "capability_id": "synth-filter",
+    "workflow_ids": [
+      "wavetable-patch"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Preserve the project and audition a versioned patch."
+  },
+  {
+    "capability_id": "synth-modulation",
+    "workflow_ids": [
+      "wavetable-patch"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Preserve the project and audition a versioned patch."
+  },
+  {
+    "capability_id": "synth-playing-mode",
+    "workflow_ids": [
+      "wavetable-patch"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Preserve the project and audition a versioned patch."
+  },
+  {
+    "capability_id": "synth-own-wave",
+    "workflow_ids": [
+      "wavetable-patch"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Preserve the project and audition a versioned patch."
+  },
+  {
+    "capability_id": "fx-chain",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-eq",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-compressor",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-sidechain",
+    "workflow_ids": [
+      "sidechain-groove"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-reverb",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-convolution",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-delay",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-distortion",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-gate",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-presets-bypass",
+    "workflow_ids": [
+      "vocal-mix"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "fx-custom-plugin",
+    "workflow_ids": [
+      "custom-effect"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Diagnose the selected signal before choosing processing."
+  },
+  {
+    "capability_id": "automation-lanes",
+    "workflow_ids": [
+      "section-automation"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Scope automation by track, parameter and time range."
+  },
+  {
+    "capability_id": "automation-curves",
+    "workflow_ids": [
+      "section-automation"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Scope automation by track, parameter and time range."
+  },
+  {
+    "capability_id": "automation-volume-pan",
+    "workflow_ids": [
+      "section-automation"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Scope automation by track, parameter and time range."
+  },
+  {
+    "capability_id": "automation-effects",
+    "workflow_ids": [
+      "section-automation"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Scope automation by track, parameter and time range."
+  },
+  {
+    "capability_id": "automation-knob-lock",
+    "workflow_ids": [
+      "section-automation"
+    ],
+    "knowledge_file": "references/midi-synthesis-effects-and-automation.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Scope automation by track, parameter and time range."
+  },
+  {
+    "capability_id": "stems-auto",
+    "workflow_ids": [
+      "targeted-stem"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Separation is not guaranteed to recover an original isolated recording."
+  },
+  {
+    "capability_id": "stems-target",
+    "workflow_ids": [
+      "targeted-stem"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Separation is not guaranteed to recover an original isolated recording."
+  },
+  {
+    "capability_id": "stems-advanced",
+    "workflow_ids": [
+      "targeted-stem"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Separation is not guaranteed to recover an original isolated recording."
+  },
+  {
+    "capability_id": "stems-external-audio",
+    "workflow_ids": [
+      "targeted-stem"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-studio.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Separation is not guaranteed to recover an original isolated recording."
+  },
+  {
+    "capability_id": "export-song-mp3",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "export-song-wav",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "export-song-video",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "export-song-stems",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "export-studio-full",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "export-studio-range",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "export-studio-multitrack",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "export-studio-stem",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "export-redownload",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/stems-mixing-mastering-and-export.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Identify the actual export route, object, format and entitlement."
+  },
+  {
+    "capability_id": "library-search",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Organization sub-operation only; publishing is not implicitly authorized."
+  },
+  {
+    "capability_id": "workspaces",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Organization sub-operation only; publishing is not implicitly authorized."
+  },
+  {
+    "capability_id": "playlists",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Organization sub-operation only; publishing is not implicitly authorized."
+  },
+  {
+    "capability_id": "playlist-to-album",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Organization sub-operation only; publishing is not implicitly authorized."
+  },
+  {
+    "capability_id": "album-create",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "album-sequence",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "album-publish",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "album-edit",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "song-link-share",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "song-publication",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "remix-permission",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "verification-required",
+    "verification_gap": "Inspect exact permission and track owner; changing remix access requires the requested visibility scope.",
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "hooks-post",
+    "workflow_ids": [
+      "hook-presentation"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "cover-art-edit",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "verification-required",
+    "verification_gap": "Artwork is an adjacent visual task. Delegate to an available authorized image workflow; do not claim this skill renders images.",
+    "execution_note": "Inspect visibility and obtain the requested release scope before mutation."
+  },
+  {
+    "capability_id": "song-trash",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "verification-required",
+    "verification_gap": "No dedicated destructive-library workflow is qualified. Identify exact song and use Trash only when requested.",
+    "execution_note": "Organization sub-operation only; publishing is not implicitly authorized."
+  },
+  {
+    "capability_id": "song-restore",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "verification-required",
+    "verification_gap": "Inspect actual Trash entry and restore only the selected object; verify restoration.",
+    "execution_note": "Organization sub-operation only; publishing is not implicitly authorized."
+  },
+  {
+    "capability_id": "song-permanent-delete",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "verification-required",
+    "verification_gap": "No automatic deletion. Exact-object explicit authorization and a preserved copy are required; never infer from cleanup intent.",
+    "execution_note": "Organization sub-operation only; publishing is not implicitly authorized."
+  },
+  {
+    "capability_id": "mobile-create",
+    "workflow_ids": [
+      "complete-song",
+      "final-delivery"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-composition.md",
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Use only controls supported by the inspected mobile surface."
+  },
+  {
+    "capability_id": "mobile-library",
+    "workflow_ids": [
+      "album-release"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Use only controls supported by the inspected mobile surface."
+  },
+  {
+    "capability_id": "mobile-offline",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/library-albums-mobile-and-publication.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Use only controls supported by the inspected mobile surface."
+  },
+  {
+    "capability_id": "mobile-subscription",
+    "workflow_ids": [],
+    "knowledge_file": "references/rights-credits-and-operating-limits.md",
+    "workflow_files": [],
+    "route_status": "verification-required",
+    "verification_gap": "Billing platform and store ownership must be inspected; do not execute purchases or cancellation from a music brief.",
+    "execution_note": "Account operation: use current account UI and evidence; do not improvise billing actions."
+  },
+  {
+    "capability_id": "credits-generation",
+    "workflow_ids": [],
+    "knowledge_file": "references/rights-credits-and-operating-limits.md",
+    "workflow_files": [],
+    "route_status": "verification-required",
+    "verification_gap": "Live price and authorized operation scope required; record actual usage independently of any estimate.",
+    "execution_note": "Account operation: use current account UI and evidence; do not improvise billing actions."
+  },
+  {
+    "capability_id": "credits-downloads",
+    "workflow_ids": [],
+    "knowledge_file": "references/rights-credits-and-operating-limits.md",
+    "workflow_files": [],
+    "route_status": "verification-required",
+    "verification_gap": "Inspect the download allowance separately from generation credits and Studio export policy.",
+    "execution_note": "Account operation: use current account UI and evidence; do not improvise billing actions."
+  },
+  {
+    "capability_id": "credits-topup",
+    "workflow_ids": [],
+    "knowledge_file": "references/rights-credits-and-operating-limits.md",
+    "workflow_files": [],
+    "route_status": "verification-required",
+    "verification_gap": "Purchasing credits is not authorized by a request to create music. Obtain exact purchase authorization.",
+    "execution_note": "Account operation: use current account UI and evidence; do not improvise billing actions."
+  },
+  {
+    "capability_id": "commercial-own-output",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/rights-credits-and-operating-limits.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Rights assessment is a release gate, not a legal guarantee."
+  },
+  {
+    "capability_id": "commercial-other-remix",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/rights-credits-and-operating-limits.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Rights assessment is a release gate, not a legal guarantee."
+  },
+  {
+    "capability_id": "input-rights",
+    "workflow_ids": [
+      "final-delivery"
+    ],
+    "knowledge_file": "references/rights-credits-and-operating-limits.md",
+    "workflow_files": [
+      "references/workflows-delivery.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Rights assessment is a release gate, not a legal guarantee."
+  },
+  {
+    "capability_id": "voice-rights",
+    "workflow_ids": [
+      "own-voice-setup"
+    ],
+    "knowledge_file": "references/rights-credits-and-operating-limits.md",
+    "workflow_files": [
+      "references/workflows-identity.md"
+    ],
+    "route_status": "documented-route-with-preflight",
+    "verification_gap": null,
+    "execution_note": "Rights assessment is a release gate, not a legal guarantee."
+  }
+]

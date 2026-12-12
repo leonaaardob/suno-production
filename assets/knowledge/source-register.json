@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "v6-launch",
+    "title": "Introducing v6",
+    "url": "https://suno.com/blog/introducing-v6",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "models",
+      "generation",
+      "editing",
+      "multimodal"
+    ],
+    "scope_note": "Product capabilities are official; comparative quality language is a vendor claim, not an independent benchmark."
+  },
+  {
+    "id": "v6-faq",
+    "title": "v6 FAQ",
+    "url": "https://help.suno.com/en/articles/13924481",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "models",
+      "controls",
+      "migration",
+      "credits"
+    ],
+    "scope_note": "Primary v6 migration and Variety reference. Does not establish a precise Max Mode price multiplier."
+  },
+  {
+    "id": "current-models",
+    "title": "Current Models: v6",
+    "url": "https://help.suno.com/en/articles/13924737",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "models",
+      "plans"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "v6-changes",
+    "title": "What is new in v6?",
+    "url": "https://help.suno.com/en/articles/13924801",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "index-and-page-located",
+    "topics": [
+      "models",
+      "generation"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "song-duration",
+    "title": "How long will my song be?",
+    "url": "https://help.suno.com/en/articles/13924929",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "duration",
+      "models"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "pricing",
+    "title": "Pricing and plan comparison",
+    "url": "https://suno.com/pricing",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "plans",
+      "credits",
+      "uploads",
+      "features"
+    ],
+    "scope_note": "Observed annual-billing display. Current table states uploads of 8 minutes Free and 30 minutes Pro/Premier, conflicting with old upload help."
+  },
+  {
+    "id": "release-notes",
+    "title": "Suno release notes",
+    "url": "https://suno.com/release-notes",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "updates",
+      "mobile",
+      "lyrics",
+      "studio",
+      "albums"
+    ],
+    "scope_note": "Selected dated entries reviewed, not every historical line. Latest observed entry: 2026-10-05."
+  },
+  {
+    "id": "v6-product",
+    "title": "Suno v6 product overview",
+    "url": "https://suno.com/v6",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "page-located",
+    "topics": [
+      "models",
+      "multimodal"
+    ],
+    "scope_note": "Supplementary product entry point; no exclusive factual claim depends on it."
+  },
+  {
+    "id": "studio-launch",
+    "title": "Introducing Studio 2.0",
+    "url": "https://suno.com/blog/studio-2",
+    "publisher": "Suno",
+    "published_or_updated": "2026-08-13",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "exports",
+      "plugins"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "speech-launch",
+    "title": "Introducing Speech (beta)",
+    "url": "https://suno.com/blog/introducing-speech-beta",
+    "publisher": "Suno",
+    "published_or_updated": "2026-10-01",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "speech"
+    ],
+    "scope_note": "Confirms public beta and voice plus music; does not fully document controls, costs or duration limits."
+  },
+  {
+    "id": "speech-ui",
+    "title": "Speech application entry point",
+    "url": "https://suno.com/speech",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "access-limited",
+    "review_status": "login-required",
+    "topics": [
+      "speech"
+    ],
+    "scope_note": "Public access redirected to sign-in; no authenticated UI inspection."
+  },
+  {
+    "id": "simple-mode",
+    "title": "Make a song in Simple Mode",
+    "url": "https://help.suno.com/en/articles/2462273",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "generation"
+    ],
+    "scope_note": "Read together with the v6 FAQ; legacy Simple navigation is not the whole v6 workflow."
+  },
+  {
+    "id": "own-lyrics",
+    "title": "Can I use my own lyrics?",
+    "url": "https://help.suno.com/en/articles/2415873",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "lyrics",
+      "generation"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "extend",
+    "title": "How do I make my song longer?",
+    "url": "https://help.suno.com/en/articles/2409601",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "editing",
+      "extend"
+    ],
+    "scope_note": "Legacy menu names may differ; retain the cut-point and Get Whole Song concepts."
+  },
+  {
+    "id": "crop",
+    "title": "How do I crop a song?",
+    "url": "https://help.suno.com/en/articles/3166529",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "editing",
+      "crop"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "replace-section",
+    "title": "Can I replace a section of a song?",
+    "url": "https://help.suno.com/en/articles/3271873",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "editing",
+      "lyrics"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "change-voice-legacy",
+    "title": "Can I change the voice or lyrics in my song?",
+    "url": "https://help.suno.com/en/articles/2417409",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-conflicted",
+    "review_status": "text-reviewed",
+    "topics": [
+      "lyrics",
+      "editing"
+    ],
+    "scope_note": "The limitation described here predates v6 local lyric editing. Do not use it to deny current editing features."
+  },
+  {
+    "id": "exclude",
+    "title": "How do I exclude elements of a song?",
+    "url": "https://help.suno.com/en/articles/3161921",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "prompting",
+      "controls"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "moderation",
+    "title": "Does Suno moderate songs?",
+    "url": "https://help.suno.com/en/articles/3198209",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "rights",
+      "moderation"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "personas",
+    "title": "What are Personas?",
+    "url": "https://help.suno.com/en/articles/3484161",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "identity",
+      "personas"
+    ],
+    "scope_note": "Voices FAQ supersedes the old menu location; model carry-over is not a fidelity guarantee."
+  },
+  {
+    "id": "music-glossary",
+    "title": "Music Glossary for Suno",
+    "url": "https://help.suno.com/en/articles/9010177",
+    "publisher": "Suno",
+    "published_or_updated": "2025-11-17",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "prompting",
+      "music-theory"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "vocal-gender",
+    "title": "Can I choose the gender of the singer?",
+    "url": "https://help.suno.com/en/articles/10153473",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "vocals",
+      "controls"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "sounds",
+    "title": "Suno Sounds: Generate Custom Audio Samples",
+    "url": "https://help.suno.com/en/articles/10625537",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "samples",
+      "sounds",
+      "loops"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "advanced-stems",
+    "title": "Advanced Stem Separation",
+    "url": "https://help.suno.com/en/articles/12702337",
+    "publisher": "Suno",
+    "published_or_updated": "2026-06-12",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "stems",
+      "credits"
+    ],
+    "scope_note": "Pricing terminology for per-extraction versus paired outputs needs confirmation in the action dialog."
+  },
+  {
+    "id": "custom-models",
+    "title": "Using Custom Models",
+    "url": "https://help.suno.com/en/articles/11362497",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "identity",
+      "custom-models"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "my-taste",
+    "title": "My Taste",
+    "url": "https://help.suno.com/en/articles/11362561",
+    "publisher": "Suno",
+    "published_or_updated": "2026-03-26",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "identity",
+      "personalization"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "voices-faq",
+    "title": "Voices FAQ",
+    "url": "https://help.suno.com/en/articles/11362433",
+    "publisher": "Suno",
+    "published_or_updated": "2026-03-26",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-conflicted",
+    "review_status": "text-reviewed",
+    "topics": [
+      "identity",
+      "voices",
+      "rights"
+    ],
+    "scope_note": "Instruction to select v5.5 is obsolete. Voice/privacy/eligibility guidance must be read with current availability information."
+  },
+  {
+    "id": "voices-setup",
+    "title": "Voices: Use Your Voice in Suno",
+    "url": "https://help.suno.com/en/articles/11362369",
+    "publisher": "Suno",
+    "published_or_updated": "2026-05-01",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "voices",
+      "recording",
+      "rights"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "creative-sliders",
+    "title": "How to Use: Creative Sliders",
+    "url": "https://help.suno.com/en/articles/6141377",
+    "publisher": "Suno",
+    "published_or_updated": "2025-06-03",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "controls"
+    ],
+    "scope_note": "Defines the original three sliders; not a calibrated v6 settings guide and not the source for Variety."
+  },
+  {
+    "id": "remaster",
+    "title": "Remaster",
+    "url": "https://help.suno.com/en/articles/8105281",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "editing",
+      "remaster"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "song-editor",
+    "title": "How to Use: Song Editor",
+    "url": "https://help.suno.com/en/articles/6141505",
+    "publisher": "Suno",
+    "published_or_updated": "2025-05-30",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "editing",
+      "arrangement"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "add-vocals",
+    "title": "Add Vocals",
+    "url": "https://help.suno.com/en/articles/6882817",
+    "publisher": "Suno",
+    "published_or_updated": "2025-07-21",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "vocals",
+      "remix"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "inspire",
+    "title": "Inspire",
+    "url": "https://help.suno.com/en/articles/6882753",
+    "publisher": "Suno",
+    "published_or_updated": "2025-07-21",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "identity",
+      "playlists"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "audio-uploads-legacy",
+    "title": "How to Use: Audio Uploads",
+    "url": "https://help.suno.com/en/articles/6141569",
+    "publisher": "Suno",
+    "published_or_updated": "2025-05-30",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-conflicted",
+    "review_status": "text-reviewed",
+    "topics": [
+      "uploads"
+    ],
+    "scope_note": "Old 60-second Free / 8-minute paid caps conflict with the current pricing comparison. Keep workflow, not these caps."
+  },
+  {
+    "id": "covers-legacy",
+    "title": "What is a Cover?",
+    "url": "https://help.suno.com/en/articles/2872257",
+    "publisher": "Suno",
+    "published_or_updated": "2024-09-27",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-conflicted",
+    "review_status": "text-reviewed",
+    "topics": [
+      "remix",
+      "covers"
+    ],
+    "scope_note": "Old launch offers and own-song-only restrictions are not a reliable description of current remix permissions."
+  },
+  {
+    "id": "studio-overview",
+    "title": "Introducing Suno Studio 2.0",
+    "url": "https://help.suno.com/en/articles/13670529",
+    "publisher": "Suno",
+    "published_or_updated": "2026-08-13",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "compatibility"
+    ],
+    "scope_note": "Export-format wording conflicts with newer export help; migration wording is a historical rollout plan, not proof Studio 1 remains accessible."
+  },
+  {
+    "id": "studio-chat",
+    "title": "Suno Studio 2.0: Chat",
+    "url": "https://help.suno.com/en/articles/13670721",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "chat"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-midi",
+    "title": "Suno Studio 2.0: MIDI",
+    "url": "https://help.suno.com/en/articles/13670593",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "midi"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-effects",
+    "title": "Suno Studio 2.0: Effects and Plugins",
+    "url": "https://help.suno.com/en/articles/13670785",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "effects",
+      "plugins"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-wavetable",
+    "title": "Suno Studio 2.0: Wavetable Synth",
+    "url": "https://help.suno.com/en/articles/13670657",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "synthesis",
+      "midi"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-automation",
+    "title": "Suno Studio 2.0: Automation",
+    "url": "https://help.suno.com/en/articles/13674305",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "automation",
+      "mixing"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-clips",
+    "title": "Suno Studio 2.0: Editing Clips",
+    "url": "https://help.suno.com/en/articles/13670977",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "editing"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-takes",
+    "title": "Suno Studio 2.0: Take Lanes",
+    "url": "https://help.suno.com/en/articles/13670913",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "editing",
+      "takes"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-recording",
+    "title": "Suno Studio 2.0: Recording",
+    "url": "https://help.suno.com/en/articles/13671041",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "recording",
+      "midi"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-dry",
+    "title": "Suno Studio 2.0: Remove FX / Get Dry",
+    "url": "https://help.suno.com/en/articles/13671105",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "restoration"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-library",
+    "title": "Suno Studio 2.0: Library",
+    "url": "https://help.suno.com/en/articles/13670849",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "library"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-shortcuts",
+    "title": "Suno Studio 2.0: Keyboard Shortcuts",
+    "url": "https://help.suno.com/en/articles/13680385",
+    "publisher": "Suno",
+    "published_or_updated": "2026-08-14",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "shortcuts"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "tempo-drift-archive",
+    "title": "Fixing Tempo Drift",
+    "url": "https://help.suno.com/en/articles/8363457",
+    "publisher": "Suno",
+    "published_or_updated": "2025-10-08",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "studio",
+      "tempo"
+    ],
+    "scope_note": "Archived Studio 1 instructions. Use as migration context; verify the current tempo/warp UI."
+  },
+  {
+    "id": "eq-guide",
+    "title": "Three Must-learn Tips for Using EQ",
+    "url": "https://suno.com/blog/about-eq",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-29",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "mixing",
+      "eq"
+    ],
+    "scope_note": "Practical advice, not universal frequency presets."
+  },
+  {
+    "id": "compression-guide",
+    "title": "What Does a Compressor Actually Do?",
+    "url": "https://suno.com/blog/about-compression",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-22",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "mixing",
+      "compression"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "voice-tips",
+    "title": "Your Voice, Reimagined",
+    "url": "https://suno.com/blog/6-tips-for-voices",
+    "publisher": "Suno",
+    "published_or_updated": "2026-06-05",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "voices",
+      "recording"
+    ],
+    "scope_note": "Official preparation tips. Availability language may have been updated after the original publication date."
+  },
+  {
+    "id": "download-song",
+    "title": "How do I download songs?",
+    "url": "https://help.suno.com/en/articles/2409921",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "page-and-index-reviewed",
+    "topics": [
+      "exports"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "studio-export",
+    "title": "Exporting from Studio",
+    "url": "https://help.suno.com/en/articles/13925249",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "exports",
+      "midi",
+      "studio"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "download-formats",
+    "title": "What types of files can I download?",
+    "url": "https://help.suno.com/en/articles/13926081",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "exports",
+      "formats"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "download-counting",
+    "title": "What counts as one download?",
+    "url": "https://help.suno.com/en/articles/13926145",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "downloads",
+      "credits"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "download-allowance",
+    "title": "How many downloads come with my subscription?",
+    "url": "https://help.suno.com/en/articles/13926209",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "downloads",
+      "plans"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "download-policy",
+    "title": "An update to downloads policy and Terms of Service",
+    "url": "https://suno.com/blog/suno-updates-tos",
+    "publisher": "Suno",
+    "published_or_updated": "2026-08-10",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "downloads",
+      "rights"
+    ],
+    "scope_note": "Policy effective 2026-09-03. Free-trial eligibility wording differs from simplified help; inspect the account."
+  },
+  {
+    "id": "terms",
+    "title": "Terms of Service",
+    "url": "https://suno.com/terms-of-service",
+    "publisher": "Suno",
+    "published_or_updated": "2026-08-10",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "rights",
+      "privacy",
+      "automation"
+    ],
+    "scope_note": "Contractual rules, not independent legal advice; no guarantee of copyright protection or third-party clearance."
+  },
+  {
+    "id": "paid-rights",
+    "title": "What rights do I have with a paid subscription?",
+    "url": "https://help.suno.com/en/articles/9601665",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-03",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "rights",
+      "commercial-use"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "remix-monetization",
+    "title": "Can I monetize a Remix?",
+    "url": "https://help.suno.com/en/articles/9604993",
+    "publisher": "Suno",
+    "published_or_updated": "2026-10-06",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "rights",
+      "remix"
+    ],
+    "scope_note": "Recent distinction between own works, including eligible formerly free works, and another creator's remix."
+  },
+  {
+    "id": "retroactive-rights-legacy",
+    "title": "If I subscribe, do I get rights for earlier songs?",
+    "url": "https://help.suno.com/en/articles/2425729",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-17",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-conflicted",
+    "review_status": "text-reviewed",
+    "topics": [
+      "rights"
+    ],
+    "scope_note": "Do not use this older default-rule page to negate the explicit 2026-10-06 paid-download eligibility route."
+  },
+  {
+    "id": "copyright-status",
+    "title": "Do I have the copyrights to songs I made?",
+    "url": "https://help.suno.com/en/articles/2746945",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-04",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "rights",
+      "copyright"
+    ],
+    "scope_note": "Use the ownership/copyright distinction; generation-date commercial-use wording must be read with newer download rules."
+  },
+  {
+    "id": "credit-reset",
+    "title": "When will I get more credits?",
+    "url": "https://help.suno.com/en/articles/2418177",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "credits",
+      "plans"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "plan-credit-pools",
+    "title": "What type of plan do I have?",
+    "url": "https://help.suno.com/en/articles/2410049",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "credits",
+      "plans"
+    ],
+    "scope_note": "Credit pool figures corroborated by current pricing."
+  },
+  {
+    "id": "album-faq",
+    "title": "Albums FAQ",
+    "url": "https://help.suno.com/en/articles/14227009",
+    "publisher": "Suno",
+    "published_or_updated": "2026-10-05",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "albums",
+      "publication"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "album-create",
+    "title": "How to Create an Album",
+    "url": "https://help.suno.com/en/articles/14227201",
+    "publisher": "Suno",
+    "published_or_updated": "2026-10-05",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "albums"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "album-add-songs",
+    "title": "How to Add Songs to My Album",
+    "url": "https://help.suno.com/en/articles/14227329",
+    "publisher": "Suno",
+    "published_or_updated": "2026-10-05",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "albums",
+      "publication"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "album-publish",
+    "title": "Publishing and Sharing your Album",
+    "url": "https://help.suno.com/en/articles/14227585",
+    "publisher": "Suno",
+    "published_or_updated": "2026-10-05",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "albums",
+      "publication"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "playlist-to-album",
+    "title": "Migrating a Playlist to an Album",
+    "url": "https://help.suno.com/en/articles/14227457",
+    "publisher": "Suno",
+    "published_or_updated": "2026-10-05",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "albums",
+      "playlists"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "remix-attribution",
+    "title": "Will I get attribution when someone Remixes my song?",
+    "url": "https://help.suno.com/en/articles/6050561",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "page-and-index-reviewed",
+    "topics": [
+      "remix",
+      "publication"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "remix-howto",
+    "title": "How do I make a Remix?",
+    "url": "https://help.suno.com/en/articles/6050497",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "page-and-index-reviewed",
+    "topics": [
+      "remix"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "remix-permissions",
+    "title": "How do I enable or disable Remixes?",
+    "url": "https://help.suno.com/en/articles/5675265",
+    "publisher": "Suno",
+    "published_or_updated": "2025-05-21",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "page-and-index-reviewed",
+    "topics": [
+      "remix",
+      "privacy"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "hooks",
+    "title": "Create: Hooks",
+    "url": "https://help.suno.com/en/articles/8049409",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "hooks",
+      "video",
+      "publication"
+    ],
+    "scope_note": ""
+  },
+  {
+    "id": "help-index",
+    "title": "Suno Knowledge Base",
+    "url": "https://help.suno.com/",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "creation-index",
+    "title": "Making Music category",
+    "url": "https://help.suno.com/en/categories/550017-making-music",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "generation"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "studio-index",
+    "title": "Studio 2.0 category",
+    "url": "https://help.suno.com/en/categories/2701953-studio-2-0",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "studio"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "studio-archive-index",
+    "title": "Studio Archive",
+    "url": "https://help.suno.com/en/categories/2702145-studio-archive",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "migration"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "billing-index",
+    "title": "Accounts and Billing category",
+    "url": "https://help.suno.com/en/categories/550209-accounts-billing",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "accounts"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "rights-index",
+    "title": "Rights and Ownership category",
+    "url": "https://help.suno.com/en/categories/550145-rights-ownership",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "rights"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "mobile-index",
+    "title": "Mobile App category",
+    "url": "https://help.suno.com/en/categories/594561-mobile-app",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "mobile"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "community-index",
+    "title": "Community Resources category",
+    "url": "https://help.suno.com/en/categories/1044993-community-resources",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "moderation"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "albums-index",
+    "title": "Albums category",
+    "url": "https://help.suno.com/en/categories/2774209-albums",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "albums"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "remix-index",
+    "title": "Remix and Attribution category",
+    "url": "https://help.suno.com/en/categories/1365953-remix-attribution",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "remix"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "blog-index",
+    "title": "Suno Blog",
+    "url": "https://suno.com/blog",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "updates"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "hub-index",
+    "title": "Suno Hub",
+    "url": "https://suno.com/hub",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "index-reviewed",
+    "topics": [
+      "discovery",
+      "marketing"
+    ],
+    "scope_note": "Index inspected; linked items not individually reviewed unless separately registered."
+  },
+  {
+    "id": "community-resource-hub",
+    "title": "Community Resource Hub: tools and guides",
+    "url": "https://www.reddit.com/r/SunoAI/comments/1plkgl8/community_resource_hub_tools_converters_guides_etc/",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "community-discovery",
+    "review_status": "selected-sections-reviewed",
+    "topics": [
+      "community",
+      "discovery"
+    ],
+    "scope_note": "Mixed-version directory and user submissions. Not an endorsement; bypass/download utilities require separate terms and security checks."
+  },
+  {
+    "id": "community-beatbox",
+    "title": "First-person report: beatbox reference adherence in v6",
+    "url": "https://www.reddit.com/r/SunoAI/comments/1wxpshm/beatbox_workflow_has_been_effectively_killed_in/",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "community-firsthand",
+    "review_status": "post-reviewed",
+    "topics": [
+      "audio-reference",
+      "regressions"
+    ],
+    "scope_note": "User comparison; no independent reproduction or controlled effect size. Relative dates were not converted into invented exact dates."
+  },
+  {
+    "id": "community-longform",
+    "title": "First-person report: late-song degradation despite Max Mode",
+    "url": "https://www.reddit.com/r/SunoAI/comments/1ws8ybp/suno_please_acknowledge_what_is_happening_with_v6/",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "community-firsthand",
+    "review_status": "post-reviewed",
+    "topics": [
+      "longform",
+      "quality"
+    ],
+    "scope_note": "Author did not share the unpublished audio; cannot independently evaluate the failure or its cause."
+  },
+  {
+    "id": "community-empty-style",
+    "title": "First-person exploration: clearing the Styles field",
+    "url": "https://www.reddit.com/r/SunoAI/comments/1wxsqaq/sometimes_if_you_clear_the_styles_and_let_suno/",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "community-firsthand",
+    "review_status": "post-reviewed",
+    "topics": [
+      "prompting",
+      "exploration"
+    ],
+    "scope_note": "Single anecdote, not a production default. Linked audio was not auditioned."
+  },
+  {
+    "id": "community-forum",
+    "title": "r/SunoAI discussion and Guide/Tip discovery",
+    "url": "https://www.reddit.com/r/SunoAI/",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "community-discovery",
+    "review_status": "selected-sections-reviewed",
+    "topics": [
+      "discovery",
+      "regressions"
+    ],
+    "scope_note": "Snapshot is selection-biased; complaints are not representative failure rates."
+  },
+  {
+    "id": "band-manager-repo",
+    "title": "Suno Band Manager: skill architecture reference",
+    "url": "https://github.com/zarlor/suno-band-manager",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "community-firsthand",
+    "review_status": "readme-reviewed-via-github",
+    "topics": [
+      "skill-design",
+      "workflows"
+    ],
+    "scope_note": "README inspected through the GitHub connector. No code installed, executed or security-audited; repository not pinned to an immutable commit."
+  },
+  {
+    "id": "band-manager-strategies",
+    "title": "Model-specific prompt strategies: v6 preview and local observations",
+    "url": "https://github.com/zarlor/suno-band-manager/blob/main/src/skills/suno-style-prompt-builder/references/model-prompt-strategies.md",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "community-firsthand",
+    "review_status": "first-220-lines-reviewed-via-github",
+    "topics": [
+      "prompting",
+      "controls",
+      "experiments"
+    ],
+    "scope_note": "Only clearly labeled author observations are firsthand. Aggregated vendor/community rules remain leads; small samples and confounds are documented."
+  },
+  {
+    "id": "video-v6-workflow",
+    "title": "Suno v6: How to Transition Your Workflow",
+    "url": "https://www.youtube.com/watch?v=tkKGNBzkHwE",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "video-not-transcribed",
+    "topics": [
+      "video",
+      "v6"
+    ],
+    "scope_note": "Linked by the official v6 FAQ. URL located; video not watched or transcribed."
+  },
+  {
+    "id": "video-studio-start",
+    "title": "Getting Started in Suno Studio 2.0",
+    "url": "https://www.youtube.com/watch?v=35AzcYYucHs",
+    "publisher": "Community author",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "video-not-transcribed",
+    "topics": [
+      "video",
+      "studio"
+    ],
+    "scope_note": "Tutorial page located; video not watched or transcribed."
+  },
+  {
+    "id": "delete-song",
+    "title": "How do I delete a song?",
+    "url": "https://help.suno.com/en/articles/2426177",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "library",
+      "privacy"
+    ],
+    "scope_note": "Navigation may differ in the current account; use the documented capability with a live interface check."
+  },
+  {
+    "id": "share-song",
+    "title": "How do I share my music?",
+    "url": "https://help.suno.com/en/articles/2565761",
+    "publisher": "Suno",
+    "published_or_updated": "2024-08-14",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "sharing",
+      "privacy"
+    ],
+    "scope_note": "Navigation may differ in the current account; use the documented capability with a live interface check."
+  },
+  {
+    "id": "workspaces",
+    "title": "What are Workspaces?",
+    "url": "https://help.suno.com/en/articles/4326849",
+    "publisher": "Suno",
+    "published_or_updated": "2025-01-14",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "library",
+      "workspaces"
+    ],
+    "scope_note": "Navigation may differ in the current account; use the documented capability with a live interface check."
+  },
+  {
+    "id": "model-picker",
+    "title": "How do I change models?",
+    "url": "https://help.suno.com/en/articles/13924993",
+    "publisher": "Suno",
+    "published_or_updated": "2026-09-09",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-current",
+    "review_status": "text-reviewed",
+    "topics": [
+      "models",
+      "controls"
+    ],
+    "scope_note": "Navigation may differ in the current account; use the documented capability with a live interface check."
+  },
+  {
+    "id": "mobile-library",
+    "title": "What is the Library?",
+    "url": "https://help.suno.com/en/articles/3726849",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "mobile",
+      "library"
+    ],
+    "scope_note": "Navigation may differ in the current account; use the documented capability with a live interface check."
+  },
+  {
+    "id": "mobile-cancel",
+    "title": "How do I cancel my subscription?",
+    "url": "https://help.suno.com/en/articles/2410369",
+    "publisher": "Suno",
+    "published_or_updated": "2025-12-19",
+    "accessed": "2026-10-08",
+    "evidence_class": "official-inherited",
+    "review_status": "text-reviewed",
+    "topics": [
+      "mobile",
+      "accounts"
+    ],
+    "scope_note": "Navigation may differ in the current account; use the documented capability with a live interface check."
+  },
+  {
+    "id": "video-studio-introduction",
+    "title": "Introducing Suno Studio 2.0",
+    "url": "https://www.youtube.com/watch?v=GZHp3WFc9Ps",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "video-not-transcribed",
+    "topics": [
+      "video"
+    ],
+    "scope_note": "Official help tutorial link followed; page contains no usable transcript."
+  },
+  {
+    "id": "video-speech-introduction",
+    "title": "Speech launch embedded video",
+    "url": "https://www.youtube.com/embed/rTezej0UyIE",
+    "publisher": "Suno",
+    "published_or_updated": null,
+    "accessed": "2026-10-08",
+    "evidence_class": "official-discovery",
+    "review_status": "fetch-throttled",
+    "topics": [
+      "video"
+    ],
+    "scope_note": "Exact embed URL returned by the official launch page. Fetch was throttled; video not watched or transcribed."
+  }
+]
