@@ -1,5 +1,7 @@
 # Stems, mixing, mastering and exports
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 ## Select the right separation task
 
 The advanced separation guide distinguishes **Auto Split**, **Split from Mix**, and **Advanced Split**. Auto can produce up to twelve parts. Split from Mix targets a selected part plus the remaining mix; Advanced exposes a broader instrument selection. The documented access is Auto/Split from Mix on Pro and the advanced mode on Premier. The selected instrument may be absent, mislabeled or poorly isolated. [advanced-stems](source-register.md#advanced-stems)

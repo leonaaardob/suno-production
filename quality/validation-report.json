@@ -1,81 +1,31 @@
 {
-  "package": "suno-production",
-  "version": "1.0.0",
-  "validated_on": "2026-10-08",
-  "environment": {
-    "python": "3.13.5",
-    "PyYAML": "6.0.3",
-    "jsonschema": "4.26.0"
+  "status": "pass",
+  "validation_scope": "local-package-only",
+  "integrity_requested": false,
+  "checks": {
+    "skill_lines": 212,
+    "skill_body_words": 1668,
+    "description_characters": 616,
+    "source_count": 102,
+    "feature_count": 161,
+    "workflow_count": 51,
+    "claim_count": 62,
+    "routed_capabilities": 161,
+    "explicit_verification_gaps": 12,
+    "corpus_behavior_case_count": 72,
+    "skill_behavior_case_count": 24,
+    "trigger_case_count": 20,
+    "product_experiment_count": 18,
+    "prompt_template_count": 32,
+    "structured_files_parsed": 30,
+    "local_links_checked": 389
   },
-  "local_package_validation": {
-    "status": "pass",
-    "validation_scope": "local-package-only",
-    "integrity_requested": false,
-    "checks": {
-      "skill_lines": 184,
-      "skill_body_words": 1388,
-      "description_characters": 616,
-      "source_count": 102,
-      "feature_count": 161,
-      "workflow_count": 51,
-      "claim_count": 62,
-      "routed_capabilities": 161,
-      "explicit_verification_gaps": 12,
-      "corpus_behavior_case_count": 72,
-      "skill_behavior_case_count": 24,
-      "trigger_case_count": 20,
-      "product_experiment_count": 18,
-      "prompt_template_count": 32,
-      "structured_files_parsed": 17,
-      "local_links_checked": 320
-    },
-    "errors": [],
-    "not_established_by_this_check": [
-      "LLM behavior",
-      "host installation",
-      "Suno integration",
-      "audio quality",
-      "current account entitlements"
-    ]
-  },
-  "unit_tests": {
-    "status": "pass",
-    "tests_run": 76,
-    "failures": 0,
-    "errors": 0,
-    "skipped": 0,
-    "log": "quality/unit-tests.log"
-  },
-  "agent_skills_constraints": {
-    "name_matches_folder": true,
-    "yaml_frontmatter_parsed": true,
-    "required_and_optional_field_constraints": "checked by bundled validator",
-    "entrypoint_lines": 184,
-    "entrypoint_body_word_count": 1388,
-    "independent_skills_ref_validator": "not-run: library unavailable locally; upstream fetch unavailable",
-    "certification_claim": false
-  },
-  "llm_behavior_cases": {
-    "status": "not-run",
-    "case_count": 96,
-    "reason": "No target-host LLM evaluation executed"
-  },
-  "trigger_cases": {
-    "status": "not-run",
-    "case_count": 20
-  },
-  "product_experiments": {
-    "status": "not-run",
-    "case_count": 18
-  },
-  "host_installation": {
-    "status": "not-performed"
-  },
-  "suno_account_operations": {
-    "status": "not-performed",
-    "credits_spent": 0,
-    "audio_generated": 0,
-    "audio_auditioned": 0
-  },
-  "integrity_note": "This report is included in CHECKSUMS.sha256. Final integrity is checked after checksum generation."
+  "errors": [],
+  "not_established_by_this_check": [
+    "LLM behavior",
+    "host installation",
+    "Suno integration",
+    "audio quality",
+    "current account entitlements"
+  ]
 }

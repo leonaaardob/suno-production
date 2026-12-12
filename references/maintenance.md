@@ -48,3 +48,17 @@ model weights or external skill implementation was copied into this package.
 The original corpus implementation brief was used as a design requirement, not
 shipped as executable instructions. Its unrun results remain unrun. Original corpus
 archive hash and package transformations are recorded in quality/provenance.json.
+
+## MCP contract maintenance
+
+The MCP snapshot is a separate, dated overlay. On a contract change, rediscover
+every actual tool, capture complete host descriptions and signatures (including
+nested parameters, defaults, bounds, enums and documented outputs), normalize
+names consistently, and export as a JSON array of name/contract records.
+Use python3 scripts/mcp_reference.py diff NEW_SNAPSHOT.json to report missing,
+new or changed tools. This compares complete contract text, not just names.
+Refresh Visuals catalog separately; query live grants and pricing at execution.
+Review changed routes, conflicts and tests before updating the snapshot and its
+manifest. Do not regenerate a fingerprint to hide a semantic change. Never log
+tokens, upload credentials or account/library data in the reusable skill.
+The helper performs offline comparison only; the host must supply current schemas.

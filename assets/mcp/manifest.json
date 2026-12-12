@@ -1,0 +1,251 @@
+{
+  "snapshot": "2026-12-12",
+  "source": "Authenticated Suno connector, host-exposed tool descriptions and typed input/output signatures; not raw wire tools/list JSON Schema",
+  "tool_count": 61,
+  "tools": {
+    "account-me": {
+      "file": "account-and-other-1.json",
+      "sha256": "2f94c2d4c06a45e0ff79320668c67f81e732a16a1fb59a4494a892c2fc7a4fa8"
+    },
+    "account-usage": {
+      "file": "account-and-other-1.json",
+      "sha256": "aaddcfe4e1eab31cee62ebfd1764fc39904a6be5023b31a0ae34f3b4316b1ad9"
+    },
+    "albums-list": {
+      "file": "library-1.json",
+      "sha256": "aa524dbff4d6ac8cd7cd43aad1d1340d460fffefc5c14bd014cfc1aed8045e4e"
+    },
+    "albums-list-clips": {
+      "file": "library-1.json",
+      "sha256": "b8ae9c4e8ff04037e619f540df939bb8942517f4679b36d2dea15fcb680e7a7a"
+    },
+    "audio-analysis": {
+      "file": "audio-inspection-1.json",
+      "sha256": "4398bb24c343c90dedd9a7b3199c1bc6a0369b81eff7c42a68ca52a3f0da5475"
+    },
+    "audio-covers-create": {
+      "file": "audio-production-1.json",
+      "sha256": "cf49cd607144d934d37292997f1761ec0fb4d659a27a42e1f9a6c0d3e8570f94"
+    },
+    "audio-create": {
+      "file": "audio-production-1.json",
+      "sha256": "d049e36ceae5c286346fd07ddb59e7749b9b48d82c8a7124cc60280553bab787"
+    },
+    "audio-download": {
+      "file": "audio-inspection-1.json",
+      "sha256": "55c1cb50e910acb378988c104391ef066bbeb8ed2f3ce45fe8dc4103b0332f0e"
+    },
+    "audio-edit": {
+      "file": "audio-inspection-1.json",
+      "sha256": "9db638f827f3cb96b763d49923d0c4c21c03350d1def2c8cbf559fccd1dcbd58"
+    },
+    "audio-extensions-create": {
+      "file": "audio-production-1.json",
+      "sha256": "7f3e97058e2504eb67bd6eae1f2597f1fcbc583b5a5e319432035b2f009d22bf"
+    },
+    "audio-full-song": {
+      "file": "audio-production-1.json",
+      "sha256": "f7550a72f55698c89ce76a34c1114d043a7a69af75ca2115af58de5b961c5d7e"
+    },
+    "audio-like": {
+      "file": "audio-inspection-1.json",
+      "sha256": "9a9af38d605683123aa1f97c74a3cdf3109f7ec49e9fcbb1998fa5f369ca2a53"
+    },
+    "audio-listen": {
+      "file": "audio-inspection-1.json",
+      "sha256": "4be59373315e8c63da733a8767a142040cbfcd7ac6e658f6a16cb26aff0dae31"
+    },
+    "audio-listen-wait": {
+      "file": "audio-inspection-1.json",
+      "sha256": "ca7b76d9da076abb5cf85bac33f41570bcc66d4bd40ca72c23eea702b2f2369d"
+    },
+    "audio-lyrics-alignment": {
+      "file": "audio-inspection-1.json",
+      "sha256": "42a9339ec78a28444c127d5665dbe76984fc45129e2e8f8401a944c6acf9787f"
+    },
+    "audio-mashups-create": {
+      "file": "audio-production-1.json",
+      "sha256": "43e33620e255842dc9062e9883d19d9436edfbf8a8fb91b1be6d25641baed6d5"
+    },
+    "audio-midi": {
+      "file": "audio-inspection-1.json",
+      "sha256": "b7200b6900270f97078a5d87c45a2cdabd7a8631d31a46a5002d8cc11fb2942a"
+    },
+    "audio-retrieve": {
+      "file": "audio-inspection-1.json",
+      "sha256": "d5d3c3494a86c6091de77da4741069f5c28911a3da07aa2614df314c4a5b6d6d"
+    },
+    "audio-settings": {
+      "file": "audio-inspection-1.json",
+      "sha256": "d5a1f5e5ae13a57250be9c1dc2301ea00ebefe1e36f9e7ac539133f100e967a2"
+    },
+    "audio-stems-create": {
+      "file": "audio-production-1.json",
+      "sha256": "b9297226f4a7278ba991e77442a9a6ff9a82d12e79d69f9a995485b699aa364e"
+    },
+    "audio-stems-retrieve": {
+      "file": "audio-inspection-1.json",
+      "sha256": "78af17aa5e9093b8de0d3893a87b735648851eaed69960dea3948ede1a29a78c"
+    },
+    "audio-unlike": {
+      "file": "audio-inspection-1.json",
+      "sha256": "d4e8d5925b6c1d859c5eecc2c46b83b5db107e10655042c65de8c1379469a3ef"
+    },
+    "audio-upload-complete": {
+      "file": "audio-production-1.json",
+      "sha256": "1427126b66d8dbfd5ee34d523f69395099e4cee9b071811048ed5a40e627d222"
+    },
+    "audio-upload-create": {
+      "file": "audio-production-1.json",
+      "sha256": "de6ad6c115b6d039015f35e53d0cac496ec1e3aa64f1d6964072fe81c3bda7ca"
+    },
+    "audio-wait": {
+      "file": "audio-inspection-1.json",
+      "sha256": "d5ee7ec17799f450b54b1af7b03812dea24c72d9959acb0cb6a40977d73154e1"
+    },
+    "characters-list": {
+      "file": "visuals-1.json",
+      "sha256": "6eca0e3482843571d6098ccb2d6d0b0d37e85d81ab580a85cfaa3df143ec33bf"
+    },
+    "characters-save": {
+      "file": "visuals-1.json",
+      "sha256": "4af3b219c754aa2c0084e2a2f11f813309d4fda303f1aa54f05b37855c053a4d"
+    },
+    "custom-models-list": {
+      "file": "account-and-other-1.json",
+      "sha256": "381809dded4d9cb2685519af6dae5f6dc69fe68aec82f1d60c76d51e24e463b8"
+    },
+    "image-create": {
+      "file": "visuals-1.json",
+      "sha256": "b1d3e6931d9b3b413266756edfb6e8a91d76f51819e7f5dd8c165b11b652a683"
+    },
+    "library-liked": {
+      "file": "library-1.json",
+      "sha256": "abfb71c48e3b147c52d984dfaaee258ff1b99efb11eda7ff18544cc4820a4da4"
+    },
+    "library-list": {
+      "file": "library-1.json",
+      "sha256": "32014032f7befda1d3cf47887cbc574ee876f4f4a1fd2c9bf8d8fbfbd65007f5"
+    },
+    "library-search": {
+      "file": "library-1.json",
+      "sha256": "27edfc8b2eccca0186277bc0727f2704dfd3ad75c8be8b4f099901106ee57519"
+    },
+    "midi-upload-complete": {
+      "file": "account-and-other-1.json",
+      "sha256": "827a260c3e4b356525bc67defbc9223b247feacdd9df6b28b208bd52bc5951b7"
+    },
+    "midi-upload-create": {
+      "file": "account-and-other-1.json",
+      "sha256": "0cf0df37c92a2dc2fd58c8c96af2bbc5300dba867832c81399d368b853628de8"
+    },
+    "playlists-add-clips": {
+      "file": "library-1.json",
+      "sha256": "fbb637712aae7b1e5a888309e1fd8aa9abd5fe00fabb61c4aa594edcf2036d5d"
+    },
+    "playlists-create": {
+      "file": "library-1.json",
+      "sha256": "141d6f56fec4285d695a9c22154997ea9ef2657f7e9b6a2c4d5e773399886bb9"
+    },
+    "playlists-list": {
+      "file": "library-1.json",
+      "sha256": "b16685050a2193fa67a3694708eab4adf9c3d8365cbd6db5b65a8d839a25bd29"
+    },
+    "playlists-list-clips": {
+      "file": "library-1.json",
+      "sha256": "5662433b3e7c6cfd6877606237b4a4f8a0ad798d987a86f9cc8877b264254752"
+    },
+    "playlists-remove-clips": {
+      "file": "library-1.json",
+      "sha256": "3599e0160f3751e555ea1f360bc05199d3d1d81a2d011facb29e64e7134601c1"
+    },
+    "sequence-create": {
+      "file": "sequence-1.json",
+      "sha256": "f8e61b90e2b4bb95f2eb94417e757a68755b1659229021fca6de4d817191df12"
+    },
+    "sequence-export": {
+      "file": "sequence-1.json",
+      "sha256": "e1f451330b3fbf4f0aea79046907d94b54ebb2100cc0c7e6e27251dfeb4614a5"
+    },
+    "sequence-generate": {
+      "file": "sequence-1.json",
+      "sha256": "3414c2e8849931b0ae6a8cdf1fd23e467d495442a2bdab1e084a2da83e0bd05a"
+    },
+    "sequence-get": {
+      "file": "sequence-1.json",
+      "sha256": "8eb30d23395bd089d726f2b2cd73b002c865bcb37204622cf9f3ec57158a5b91"
+    },
+    "sequence-list": {
+      "file": "sequence-1.json",
+      "sha256": "d728834a755bfbff3ab65338393cf8f59fc678a8713c20483fe107010c180fa0"
+    },
+    "sequence-update": {
+      "file": "sequence-1.json",
+      "sha256": "d455b5041c8cc08fabf881ec40650b9de1efd327c32cfc22b5a7680c6383948e"
+    },
+    "sounds-create": {
+      "file": "account-and-other-1.json",
+      "sha256": "6865ce9942d53f7b64281b2cc28b3bd06bbc29a71c3d95133923511feb696a05"
+    },
+    "speech-create": {
+      "file": "account-and-other-1.json",
+      "sha256": "ccb3b04e03a20a66c8039ddd957e74fee079e5497f15b6fa02d052cec380d9cf"
+    },
+    "video-assemble": {
+      "file": "visuals-1.json",
+      "sha256": "4fc001de6a73e56c990eb017c813038d47db14430bea6425947c5dc3f29c5f94"
+    },
+    "video-create": {
+      "file": "visuals-1.json",
+      "sha256": "9507cd208a606fee9b06835023482cfa2b686857daee929b5463ef568d4ba670"
+    },
+    "visuals-download": {
+      "file": "visuals-1.json",
+      "sha256": "a36d2f59d10888ff40c0128be4bedac8f3d4ee6443dcda2450f7e5000ab4fc19"
+    },
+    "visuals-library": {
+      "file": "visuals-1.json",
+      "sha256": "a278c5f43035f9ae9e86af74f39ed6ac80efc7b49da84ceeea0e2a94cd9a40a8"
+    },
+    "visuals-models": {
+      "file": "visuals-1.json",
+      "sha256": "6666249ea7ef81dede3b8ff6b718efe9863c2f69aa2f92e2b7c434829884fded"
+    },
+    "visuals-show": {
+      "file": "visuals-2.json",
+      "sha256": "5cc2628eb4847fd9f84550d171704d7df130cfe7c68629a11deace07ecdadbdb"
+    },
+    "visuals-upload-complete": {
+      "file": "visuals-2.json",
+      "sha256": "1ffd3ad828116811b22259ddd8adc2f7a3ec2453c2487af8d87d2db5b0376842"
+    },
+    "visuals-upload-create": {
+      "file": "visuals-2.json",
+      "sha256": "0b20d2da8a05369660bbd57d3e7197d6117d67e7d8516d7968e3f0673e614f46"
+    },
+    "visuals-wait": {
+      "file": "visuals-2.json",
+      "sha256": "98e5e042070fd4103ceea933d78bbcd79e86426411e22542fc1cfd0b1ee84ea0"
+    },
+    "voices-list": {
+      "file": "account-and-other-1.json",
+      "sha256": "f202b7a0722b4317291e8651e7e6fd2cf297e5190451a3798ada573bc766625e"
+    },
+    "voices-start": {
+      "file": "account-and-other-1.json",
+      "sha256": "f8ed33483497722dae455f5244117bb4966e4edc444e67c98fcc72b7f9440d37"
+    },
+    "workspaces-create": {
+      "file": "library-1.json",
+      "sha256": "916332e121b4de1ebb797344bbf2dfd2a06ca3aaa15900156795da1af4812332"
+    },
+    "workspaces-list": {
+      "file": "library-1.json",
+      "sha256": "2eef723b400dcb532adacbc06a5c41fe24eb62a948b00bc55d40d4a67dde4e09"
+    },
+    "workspaces-update-clips": {
+      "file": "library-1.json",
+      "sha256": "1583c8bc3c1a4613cac9dbf8f76ec33d7fbbce654b3f4305f5cbffca46648732"
+    }
+  }
+}

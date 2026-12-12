@@ -1,5 +1,7 @@
 # Platform state and evidence rules
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 > Retained corpus reference. Statements about what the original research did not
 > execute do not establish this package's installation state. SKILL.md defines
 > current agent behavior; actual host/session records establish execution.

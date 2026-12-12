@@ -1,0 +1,164 @@
+{
+  "snapshot": "2026-12-12",
+  "scope": "catalog observed on connected account; refresh at runtime",
+  "catalog": {
+    "defaults": {
+      "extend": "video-1",
+      "image_edit": "image-1",
+      "image_to_video": "video-2",
+      "text_to_image": "image-1",
+      "text_to_video": "video-2"
+    },
+    "models": [
+      {
+        "id": "video-1",
+        "label": "Fast",
+        "description": "Fastest drafts, delivered at 480p",
+        "media_type": "video",
+        "tasks": [
+          "text_to_video",
+          "image_to_video",
+          "extend"
+        ],
+        "max_takes": 2,
+        "default_takes": 2,
+        "durations": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "default_duration_s": 5,
+        "resolutions": [
+          "480p"
+        ],
+        "default_resolution": "480p",
+        "aspects": [
+          "9:16",
+          "1:1",
+          "16:9",
+          "4:3",
+          "3:4"
+        ],
+        "audio": "optional",
+        "lip_sync": false,
+        "credits_per_second": {
+          "480p": 15
+        }
+      },
+      {
+        "id": "video-2",
+        "label": "Standard",
+        "description": "Optimized for speed and cost",
+        "media_type": "video",
+        "tasks": [
+          "text_to_video",
+          "image_to_video",
+          "extend"
+        ],
+        "max_takes": 2,
+        "default_takes": 2,
+        "durations": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "default_duration_s": 5,
+        "resolutions": [
+          "720p"
+        ],
+        "default_resolution": "720p",
+        "aspects": [
+          "9:16",
+          "1:1",
+          "16:9",
+          "4:3",
+          "3:4"
+        ],
+        "audio": "optional",
+        "lip_sync": false,
+        "credits_per_second": {
+          "720p": 30
+        }
+      },
+      {
+        "id": "image-1",
+        "label": "Fast",
+        "description": "Optimized for speed",
+        "media_type": "image",
+        "tasks": [
+          "text_to_image",
+          "image_edit"
+        ],
+        "max_takes": 2,
+        "default_takes": 2,
+        "aspects": [
+          "1:1",
+          "9:16",
+          "16:9"
+        ],
+        "audio": "not_supported",
+        "lip_sync": false,
+        "output_size": "1K",
+        "credits_per_generation": 1
+      },
+      {
+        "id": "image-2",
+        "label": "Standard",
+        "description": "Optimized for detail & quality",
+        "media_type": "image",
+        "tasks": [
+          "text_to_image",
+          "image_edit"
+        ],
+        "max_takes": 2,
+        "default_takes": 2,
+        "aspects": [
+          "1:1",
+          "9:16",
+          "16:9"
+        ],
+        "audio": "not_supported",
+        "lip_sync": false,
+        "output_size": "1K",
+        "credits_per_generation": 25
+      },
+      {
+        "id": "image-4",
+        "label": "Max",
+        "description": "Highest quality",
+        "media_type": "image",
+        "tasks": [
+          "text_to_image",
+          "image_edit"
+        ],
+        "max_takes": 2,
+        "default_takes": 2,
+        "aspects": [
+          "1:1",
+          "9:16",
+          "16:9"
+        ],
+        "audio": "not_supported",
+        "lip_sync": false,
+        "output_size": "2K",
+        "credits_per_generation": 50
+      }
+    ]
+  }
+}

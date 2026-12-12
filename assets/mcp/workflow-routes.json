@@ -1,0 +1,738 @@
+[
+  {
+    "id": "complete-song",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Custom for approved lyrics and separate style/exclusions; instrumental only when requested. Generate only authorized candidates; inspect the requested musical criteria.",
+    "origin": "corpus"
+  },
+  {
+    "id": "instrumental-track",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Custom for approved lyrics and separate style/exclusions; instrumental only when requested. Generate only authorized candidates; inspect the requested musical criteria.",
+    "origin": "corpus"
+  },
+  {
+    "id": "original-beat",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Custom for approved lyrics and separate style/exclusions; instrumental only when requested. Generate only authorized candidates; inspect the requested musical criteria.",
+    "origin": "corpus"
+  },
+  {
+    "id": "reggae-ragga-contrast",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Custom for approved lyrics and separate style/exclusions; instrumental only when requested. Generate only authorized candidates; inspect the requested musical criteria.",
+    "origin": "corpus"
+  },
+  {
+    "id": "child-safe-heavy-trap",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Custom for approved lyrics and separate style/exclusions; instrumental only when requested. Generate only authorized candidates; inspect the requested musical criteria.",
+    "origin": "corpus"
+  },
+  {
+    "id": "duet-call-response",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Custom for approved lyrics and separate style/exclusions; instrumental only when requested. Generate only authorized candidates; inspect the requested musical criteria.",
+    "origin": "corpus"
+  },
+  {
+    "id": "multilingual-song",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Custom for approved lyrics and separate style/exclusions; instrumental only when requested. Generate only authorized candidates; inspect the requested musical criteria.",
+    "origin": "corpus"
+  },
+  {
+    "id": "rapid-sketch",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Simple description and authorized references; keep a sketch distinct from accepted output.",
+    "origin": "corpus"
+  },
+  {
+    "id": "strict-short-song",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Set duration and strict/guidance when appropriate; verify ending and actual duration. Exact editorial cuts require user or authorized local editing.",
+    "origin": "corpus"
+  },
+  {
+    "id": "jingle",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "audio-create",
+      "audio-wait",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Set duration and strict/guidance when appropriate; verify ending and actual duration. Exact editorial cuts require user or authorized local editing.",
+    "origin": "corpus"
+  },
+  {
+    "id": "cinematic-cue",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "audio-wait",
+      "audio-analysis",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use observed visual brief as text; direct visual-to-song input and exact Studio event alignment are not exposed. Manual arrangement if needed.",
+    "origin": "corpus"
+  },
+  {
+    "id": "sonic-logo",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "sounds-create",
+      "audio-retrieve",
+      "audio-analysis",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Sounds for short event/loop, tempo/key if relevant; length chosen by model. Exact trim, clean loop joins or extended arrangement require inspection and manual/local editing.",
+    "origin": "corpus"
+  },
+  {
+    "id": "ambience",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "sounds-create",
+      "audio-retrieve",
+      "audio-analysis",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Sounds for short event/loop, tempo/key if relevant; length chosen by model. Exact trim, clean loop joins or extended arrangement require inspection and manual/local editing.",
+    "origin": "corpus"
+  },
+  {
+    "id": "seamless-loop",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "sounds-create",
+      "audio-retrieve",
+      "audio-analysis",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Sounds for short event/loop, tempo/key if relevant; length chosen by model. Exact trim, clean loop joins or extended arrangement require inspection and manual/local editing.",
+    "origin": "corpus"
+  },
+  {
+    "id": "one-shot",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "sounds-create",
+      "audio-retrieve",
+      "audio-analysis",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use Sounds for short event/loop, tempo/key if relevant; length chosen by model. Exact trim, clean loop joins or extended arrangement require inspection and manual/local editing.",
+    "origin": "corpus"
+  },
+  {
+    "id": "speech-script",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "speech-create",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Select script or prompt, not both; backing_music and voice as applicable. Verify words, pacing and music; a combined multitrack project is not available.",
+    "origin": "corpus"
+  },
+  {
+    "id": "poetry-with-score",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "speech-create",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Select script or prompt, not both; backing_music and voice as applicable. Verify words, pacing and music; a combined multitrack project is not available.",
+    "origin": "corpus"
+  },
+  {
+    "id": "demo-development",
+    "status": "hybrid",
+    "tools": [
+      "audio-upload-create",
+      "audio-upload-complete",
+      "audio-retrieve",
+      "audio-covers-create",
+      "audio-create",
+      "audio-extensions-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait",
+      "midi-upload-create",
+      "midi-upload-complete"
+    ],
+    "execution_note": "Keep raw original; use permitted uploaded reference with scoped cover/extension/Simple route. Exact notes, Studio placement and verification of MIDI may require human handoff.",
+    "origin": "corpus"
+  },
+  {
+    "id": "hummed-melody",
+    "status": "hybrid",
+    "tools": [
+      "audio-upload-create",
+      "audio-upload-complete",
+      "audio-retrieve",
+      "audio-covers-create",
+      "audio-create",
+      "audio-extensions-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait",
+      "midi-upload-create",
+      "midi-upload-complete"
+    ],
+    "execution_note": "Keep raw original; use permitted uploaded reference with scoped cover/extension/Simple route. Exact notes, Studio placement and verification of MIDI may require human handoff.",
+    "origin": "corpus"
+  },
+  {
+    "id": "beatbox-guide",
+    "status": "hybrid",
+    "tools": [
+      "audio-upload-create",
+      "audio-upload-complete",
+      "audio-retrieve",
+      "audio-covers-create",
+      "audio-create",
+      "audio-extensions-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait",
+      "midi-upload-create",
+      "midi-upload-complete"
+    ],
+    "execution_note": "Keep raw original; use permitted uploaded reference with scoped cover/extension/Simple route. Exact notes, Studio placement and verification of MIDI may require human handoff.",
+    "origin": "corpus"
+  },
+  {
+    "id": "own-voice-setup",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "voices-start",
+      "voices-list",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "User completes enrollment and verification on Suno; resume with actual ready voice ID and approved diagnostic generation.",
+    "origin": "corpus"
+  },
+  {
+    "id": "persona-continuity",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No Persona create/select tool. Give the original UI workflow; do not silently substitute Voices.",
+    "origin": "corpus"
+  },
+  {
+    "id": "album-identity",
+    "status": "hybrid",
+    "tools": [
+      "voices-list",
+      "custom-models-list",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use an entitled existing voice or model; Persona/My Taste and creation of album/identity assets require manual handling.",
+    "origin": "corpus"
+  },
+  {
+    "id": "custom-model-curation",
+    "status": "hybrid",
+    "tools": [
+      "custom-models-list",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Training and uploading training examples to a new custom model require manual steps; use an existing ready model only.",
+    "origin": "corpus"
+  },
+  {
+    "id": "playlist-inspiration",
+    "status": "hybrid",
+    "tools": [
+      "playlists-list",
+      "playlists-list-clips",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Select permitted song references (up to ten) from playlist; no direct Inspire playlist setting. Use human UI for exact playlist conditioning.",
+    "origin": "corpus"
+  },
+  {
+    "id": "add-vocal",
+    "status": "hybrid",
+    "tools": [
+      "audio-retrieve",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Describe the change using one permitted song reference; no dedicated Add Vocals/Add Instrumentals control. Exact original-track preservation needs manual Studio work.",
+    "origin": "corpus"
+  },
+  {
+    "id": "add-backing",
+    "status": "hybrid",
+    "tools": [
+      "audio-retrieve",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Describe the change using one permitted song reference; no dedicated Add Vocals/Add Instrumentals control. Exact original-track preservation needs manual Studio work.",
+    "origin": "corpus"
+  },
+  {
+    "id": "style-cover",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "audio-covers-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use source lyrics explicitly to keep singing; choose voice/model/style/controls only if exposed and approved.",
+    "origin": "corpus"
+  },
+  {
+    "id": "multi-source-mashup",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "audio-mashups-create",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Dedicated mashup exactly two parents; Simple up to ten permitted references. Exact positioning/mixing requires manual Studio.",
+    "origin": "corpus"
+  },
+  {
+    "id": "new-ending",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "audio-analysis",
+      "audio-extensions-create",
+      "audio-wait",
+      "audio-full-song",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Choose handoff time relative to source; join only selected completed chain end; verify ending.",
+    "origin": "corpus"
+  },
+  {
+    "id": "one-word-repair",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "audio-lyrics-alignment",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Follow sung-lyrics-repair; one reference, Simple description, no incompatible fields; compare parent and candidates; metadata edit is not audio edit.",
+    "origin": "corpus"
+  },
+  {
+    "id": "section-rewrite",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "audio-lyrics-alignment",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Follow sung-lyrics-repair; one reference, Simple description, no incompatible fields; compare parent and candidates; metadata edit is not audio edit.",
+    "origin": "corpus"
+  },
+  {
+    "id": "radio-edit",
+    "status": "hybrid",
+    "tools": [
+      "audio-retrieve",
+      "audio-analysis",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Simple can request cuts but not deterministic crop/fade/reorder; hand off exact timeline edit to Studio or authorized local tools.",
+    "origin": "corpus"
+  },
+  {
+    "id": "remaster-candidate",
+    "status": "hybrid",
+    "tools": [
+      "audio-retrieve",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Simple supports remaster request but no dedicated variation-strength parameter. Manual comparison and level-matched audition where necessary.",
+    "origin": "corpus"
+  },
+  {
+    "id": "targeted-stem",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-stems-create",
+      "audio-stems-retrieve",
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Choose two or twelve parts; check cost, both takes, partial status, bleed and alignment. A specific extraction via Simple is optional and less controlled.",
+    "origin": "corpus"
+  },
+  {
+    "id": "replace-instrument",
+    "status": "hybrid",
+    "tools": [
+      "audio-stems-create",
+      "audio-stems-retrieve",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Generate candidates via scoped Simple transformation or stems; exact isolated track placement and take-lane commit remain manual.",
+    "origin": "corpus"
+  },
+  {
+    "id": "audio-to-midi",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "audio-midi"
+    ],
+    "execution_note": "Premier/Studio required even if feature listed; wait for successful .mid URL, inspect/correct notes manually or with authorized local tooling.",
+    "origin": "corpus"
+  },
+  {
+    "id": "midi-to-audio",
+    "status": "hybrid",
+    "tools": [
+      "midi-upload-create",
+      "midi-upload-complete",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "MIDI under 256 KB with notes; Simple v6-wild, no custom model. Exact score editing/playback remains manual.",
+    "origin": "corpus"
+  },
+  {
+    "id": "wavetable-patch",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "Studio synthesis, effects, automation, clip warp and deterministic mix operations are not exposed. Preserve manual instructions and do not claim changes.",
+    "origin": "corpus"
+  },
+  {
+    "id": "custom-effect",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "Studio synthesis, effects, automation, clip warp and deterministic mix operations are not exposed. Preserve manual instructions and do not claim changes.",
+    "origin": "corpus"
+  },
+  {
+    "id": "vocal-mix",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "Studio synthesis, effects, automation, clip warp and deterministic mix operations are not exposed. Preserve manual instructions and do not claim changes.",
+    "origin": "corpus"
+  },
+  {
+    "id": "sidechain-groove",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "Studio synthesis, effects, automation, clip warp and deterministic mix operations are not exposed. Preserve manual instructions and do not claim changes.",
+    "origin": "corpus"
+  },
+  {
+    "id": "section-automation",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "Studio synthesis, effects, automation, clip warp and deterministic mix operations are not exposed. Preserve manual instructions and do not claim changes.",
+    "origin": "corpus"
+  },
+  {
+    "id": "timing-repair",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "Studio synthesis, effects, automation, clip warp and deterministic mix operations are not exposed. Preserve manual instructions and do not claim changes.",
+    "origin": "corpus"
+  },
+  {
+    "id": "final-delivery",
+    "status": "hybrid",
+    "tools": [
+      "audio-retrieve",
+      "audio-analysis",
+      "audio-download",
+      "audio-stems-create",
+      "audio-stems-retrieve",
+      "audio-midi",
+      "visuals-download"
+    ],
+    "execution_note": "Choose only the requested format; separate download-credit approval and entitlement; full Studio multitrack/range exports and file integrity checks require manual/local work.",
+    "origin": "corpus"
+  },
+  {
+    "id": "album-release",
+    "status": "hybrid",
+    "tools": [
+      "library-search",
+      "workspaces-list",
+      "workspaces-create",
+      "workspaces-update-clips",
+      "playlists-list",
+      "playlists-create",
+      "playlists-list-clips",
+      "playlists-add-clips",
+      "playlists-remove-clips",
+      "albums-list",
+      "albums-list-clips",
+      "audio-edit",
+      "audio-settings"
+    ],
+    "execution_note": "Organize songs, inspect albums, update metadata and explicitly authorized song visibility. Album creation, sequencing and publication are manual.",
+    "origin": "corpus"
+  },
+  {
+    "id": "hook-presentation",
+    "status": "hybrid",
+    "tools": [
+      "audio-analysis",
+      "audio-lyrics-alignment",
+      "visuals-models",
+      "sequence-create",
+      "sequence-generate",
+      "sequence-export",
+      "visuals-wait",
+      "visuals-download"
+    ],
+    "execution_note": "Can prepare a timed presentation/video; no Hooks posting endpoint. Publish manually only after explicit approval.",
+    "origin": "corpus"
+  },
+  {
+    "id": "karaoke-backing",
+    "status": "mcp",
+    "tools": [
+      "audio-stems-create",
+      "audio-stems-retrieve",
+      "audio-listen",
+      "audio-listen-wait",
+      "audio-download"
+    ],
+    "execution_note": "Select instrumental stem and verify residue/timing; use confirmed download flow only if requested.",
+    "origin": "corpus"
+  },
+  {
+    "id": "v6-migration",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "account-usage",
+      "custom-models-list",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Preserve old audio; compare current allowed model on an authorized small test; no old model guarantee.",
+    "origin": "corpus"
+  },
+  {
+    "id": "reference-analysis",
+    "status": "hybrid",
+    "tools": [
+      "audio-upload-create",
+      "audio-upload-complete",
+      "audio-retrieve",
+      "audio-analysis",
+      "audio-listen",
+      "audio-listen-wait",
+      "audio-lyrics-alignment"
+    ],
+    "execution_note": "Inspect an authorized Suno clip, or upload only if specifically authorized; images/video and unavailable media need human/local inspection.",
+    "origin": "corpus"
+  },
+  {
+    "id": "subtitle-word-repair",
+    "status": "local",
+    "tools": [],
+    "execution_note": "Use existing exact-match SRT helper; text-only, no Suno mutation. Optional alignment only when separately authorized and relevant.",
+    "origin": "corpus"
+  },
+  {
+    "id": "intelligent-audio-review",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Free service-assisted audio inspection; not direct human audition.",
+    "origin": "mcp-1.1"
+  },
+  {
+    "id": "musical-timing-analysis",
+    "status": "mcp",
+    "tools": [
+      "audio-analysis",
+      "audio-lyrics-alignment"
+    ],
+    "execution_note": "Measured timing and uncertain alignment; stop on terminal status.",
+    "origin": "mcp-1.1"
+  },
+  {
+    "id": "sung-lyrics-repair",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "audio-lyrics-alignment",
+      "audio-create",
+      "audio-wait",
+      "audio-listen",
+      "audio-listen-wait"
+    ],
+    "execution_note": "Use localized reference-based edit; retain parent and protected scope.",
+    "origin": "mcp-1.1"
+  },
+  {
+    "id": "music-video-production",
+    "status": "mcp",
+    "tools": [
+      "audio-analysis",
+      "audio-lyrics-alignment",
+      "visuals-models",
+      "characters-list",
+      "characters-save",
+      "visuals-upload-create",
+      "visuals-upload-complete",
+      "sequence-create",
+      "image-create",
+      "video-create",
+      "sequence-generate",
+      "visuals-wait",
+      "visuals-show",
+      "sequence-get",
+      "sequence-update",
+      "sequence-export",
+      "video-assemble",
+      "visuals-download",
+      "audio-download"
+    ],
+    "execution_note": "Quote Visuals actions; choose appropriate tools only; review keyframes, timeline and export. User approval for new spend or unlocking downloads.",
+    "origin": "mcp-1.1"
+  }
+]

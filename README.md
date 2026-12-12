@@ -1,6 +1,6 @@
 # Suno Production — Agent Skill
 
-Version **1.0.0** · Knowledge snapshot **2026-10-08** · Skill ID **suno-production**
+Version **1.1.0** · Corpus **2026-10-08** · MCP contract **2026-12-12** · Skill ID **suno-production**
 
 A portable, source-grounded production skill for Suno v6 and its surrounding
 application. It turns a musical brief into ready-to-use inputs, selects scoped
@@ -20,6 +20,12 @@ lyrics, strict delivery duration, references, identities, editing, Studio, MIDI,
 synthesis, effects, automation, stems, Sounds, Speech, mobile, exports, library
 organization, publication and operating limits. Coverage is relative to the
 dated corpus, not a guarantee of future features or every account entitlement.
+
+Version 1.1 adds the official Suno MCP execution overlay: 61 full host tool
+contracts, routes for all 161 corpus capabilities and 51 workflows, four new
+MCP workflows, project execution preferences and separate budget ledgers.
+See [MCP reference](references/mcp/README.md) and
+[configuration](references/mcp/configuration.md).
 
 ## Installation
 
@@ -66,6 +72,12 @@ Technical documentation and prompt direction are English; requested lyrics and
 scripts keep their creative language. The skill does not impose a global genre,
 age limit or duration inherited from another project.
 
+Choose manual or automatic mode for each project. For automatic mode, connect
+the official Suno MCP in your host through its supported connection flow. The
+skill discovers available tools and checks actual account entitlements. It
+does not install the connector or bundle credentials. The same production
+methodology remains available in manual mode.
+
 ## Local helpers
 
 Run from the skill directory, or invoke a script by its actual absolute path.
@@ -75,6 +87,9 @@ python3 scripts/lookup.py search "strict duration" --kind workflow --limit 3
 python3 scripts/lookup.py get feature word-level-edit
 python3 scripts/lookup.py get workflow subtitle-word-repair
 python3 scripts/lookup.py get source v6-faq
+python3 scripts/mcp_reference.py tool audio-create
+python3 scripts/mcp_reference.py workflow music-video-production
+python3 scripts/mcp_reference.py capability word-level-edit
 python3 scripts/lyrics_audit.py lyrics.txt --max-seconds 180 --reserved-seconds 24 --words-per-minute 95
 python3 scripts/patch_srt.py song.srt approved-patches.json
 python3 scripts/patch_srt.py song.srt approved-patches.json --output song.corrected.srt
@@ -105,10 +120,11 @@ was generated or auditioned as part of packaging the skill.
 
 ## Execution boundary
 
-No Suno connector, credentials, downloader or API implementation is included.
-Drafting works without an account integration. Actual generation, editing, export,
-voice enrollment or publication requires an available authorized execution tool
-and current account checks. Installing a knowledge skill does not grant those
+No Suno connector, credentials, downloader or API client is included.
+Drafting works without an account integration. Automatic generation, editing,
+export, voice enrollment or publication uses the host-provided authorized official
+Suno MCP and current account checks. Some Studio and library actions remain
+manual; inspect the explicit route rather than assuming parity. Installing a knowledge skill does not grant those
 capabilities. All sensitive actions retain the user's scope and permission.
 
 ## Format and provenance

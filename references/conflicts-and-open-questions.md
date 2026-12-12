@@ -1,5 +1,7 @@
 # Contradictions, open questions and update backlog
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 This file is part of the knowledge contract, not optional caution text. Items marked unresolved must not become authoritative skill defaults. The resolution below is a research decision about source precedence; it is not an authenticated account test.
 
 ## Active source conflicts

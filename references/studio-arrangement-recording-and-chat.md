@@ -1,5 +1,7 @@
 # Studio: arrangement, recording and contextual Chat
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 ## Access and environment
 
 Studio 2.0 is a Premier feature. Suno recommends Chrome; Safari does not expose the documented Web MIDI workflow. The overview specifies a desktop/laptop/tablet environment, at least 768 pixels of screen width, 4 GB RAM and a CPU with SIMD support. It does not support conventional VST/Audio Units hosting or direct DAW synchronization. [studio-overview](source-register.md#studio-overview)

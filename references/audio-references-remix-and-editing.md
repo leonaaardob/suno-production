@@ -1,5 +1,7 @@
 # Audio references, remixing and local editing
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 ## Prepare a reference by function
 
 A proposed preparation pass identifies what the reference is supposed to supply: rhythm, melody, harmonic movement, vocal identity, sound design or arrangement. Trim irrelevant lead-in, choose a representative passage, avoid clipping, and retain the unmodified original. Do not normalize, denoise and compress by reflex; each process can alter the characteristic you want to preserve.

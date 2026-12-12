@@ -1,5 +1,7 @@
 # Voices, Personas and musical identity
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 “Make it sound like me” has several meanings. Resolve whether the user wants their verified singing voice, a recurring synthetic singer, a stable band's sound, familiar taste, a writing style or a playlist's overall atmosphere. Selecting every identity feature at once makes the result harder to diagnose.
 
 ## Six distinct identity mechanisms

@@ -1,0 +1,1258 @@
+[
+  {
+    "id": "model-core",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create"
+    ],
+    "execution_note": "Choose allowed model; omit to use account default."
+  },
+  {
+    "id": "model-wild",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create"
+    ],
+    "execution_note": "Choose allowed model; omit to use account default."
+  },
+  {
+    "id": "model-mini",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create"
+    ],
+    "execution_note": "Choose allowed model; omit to use account default."
+  },
+  {
+    "id": "model-selection",
+    "status": "mcp",
+    "tools": [
+      "account-usage",
+      "audio-create"
+    ],
+    "execution_note": "Choose allowed model; omit to use account default."
+  },
+  {
+    "id": "older-song-iteration",
+    "status": "hybrid",
+    "tools": [
+      "audio-retrieve",
+      "audio-create",
+      "audio-covers-create",
+      "audio-extensions-create"
+    ],
+    "execution_note": "Current model only; preserve old rendering, no legacy model guarantee."
+  },
+  {
+    "id": "simple-mode",
+    "status": "mcp",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Simple description; incompatible with style and usually lyrics."
+  },
+  {
+    "id": "multimodal-text",
+    "status": "mcp",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Simple description; incompatible with style and usually lyrics."
+  },
+  {
+    "id": "custom-fields",
+    "status": "mcp",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Custom separate lyrics/style/negative_style/title; preserve approved text."
+  },
+  {
+    "id": "user-lyrics",
+    "status": "mcp",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Custom separate lyrics/style/negative_style/title; preserve approved text."
+  },
+  {
+    "id": "instrumental-generation",
+    "status": "mcp",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "instrumental true; voice_id overrides."
+  },
+  {
+    "id": "generation-duration",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "audio-extensions-create"
+    ],
+    "execution_note": "MCP target 15–360 seconds, not application eight-minute capability; extend or manual route if necessary."
+  },
+  {
+    "id": "lyric-co-writing",
+    "status": "advisory",
+    "tools": [],
+    "execution_note": "Agent drafts and revises without spending; Simple may generate lyrics only with authorized audio generation."
+  },
+  {
+    "id": "lyric-variants",
+    "status": "advisory",
+    "tools": [],
+    "execution_note": "Agent drafts and revises without spending; Simple may generate lyrics only with authorized audio generation."
+  },
+  {
+    "id": "lyric-writing-style",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No saved writing-style selection exposed; retain author-provided style in local project."
+  },
+  {
+    "id": "multimodal-audio",
+    "status": "mcp",
+    "tools": [
+      "audio-upload-create",
+      "audio-upload-complete",
+      "audio-create"
+    ],
+    "execution_note": "Upload authorized audio, wait for completed clip, use supported reference route."
+  },
+  {
+    "id": "multimodal-image",
+    "status": "hybrid",
+    "tools": [
+      "visuals-upload-create",
+      "visuals-upload-complete",
+      "audio-create"
+    ],
+    "execution_note": "Visuals can ingest images/video, but no direct visual reference parameter for music creation. Translate observed creative intent to text; use UI for direct conditioning."
+  },
+  {
+    "id": "multimodal-video",
+    "status": "hybrid",
+    "tools": [
+      "visuals-upload-create",
+      "visuals-upload-complete",
+      "audio-create"
+    ],
+    "execution_note": "Visuals can ingest images/video, but no direct visual reference parameter for music creation. Translate observed creative intent to text; use UI for direct conditioning."
+  },
+  {
+    "id": "multisong-reference",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-mashups-create"
+    ],
+    "execution_note": "Simple accepts up to ten references; dedicated mashup exactly two."
+  },
+  {
+    "id": "playlist-reference",
+    "status": "hybrid",
+    "tools": [
+      "playlists-list",
+      "playlists-list-clips",
+      "audio-create"
+    ],
+    "execution_note": "Resolve permitted songs; no direct playlist Inspire parameter."
+  },
+  {
+    "id": "inspire-playlist",
+    "status": "hybrid",
+    "tools": [
+      "playlists-list",
+      "playlists-list-clips",
+      "audio-create"
+    ],
+    "execution_note": "Resolve permitted songs; no direct playlist Inspire parameter."
+  },
+  {
+    "id": "variety-control",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-covers-create",
+      "audio-extensions-create",
+      "audio-mashups-create"
+    ],
+    "execution_note": "Operation-specific controls; variety integer 0–4, sliders 0–1; audio-influence requires suitable source."
+  },
+  {
+    "id": "weirdness-control",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-covers-create",
+      "audio-extensions-create",
+      "audio-mashups-create"
+    ],
+    "execution_note": "Operation-specific controls; variety integer 0–4, sliders 0–1; audio-influence requires suitable source."
+  },
+  {
+    "id": "style-influence",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-covers-create",
+      "audio-extensions-create",
+      "audio-mashups-create"
+    ],
+    "execution_note": "Operation-specific controls; variety integer 0–4, sliders 0–1; audio-influence requires suitable source."
+  },
+  {
+    "id": "audio-influence",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-covers-create",
+      "audio-extensions-create",
+      "audio-mashups-create"
+    ],
+    "execution_note": "Operation-specific controls; variety integer 0–4, sliders 0–1; audio-influence requires suitable source."
+  },
+  {
+    "id": "max-mode",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-covers-create",
+      "audio-extensions-create",
+      "audio-mashups-create"
+    ],
+    "execution_note": "Explicit request only; entitlement and cost restrictions."
+  },
+  {
+    "id": "duration-target",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-extensions-create",
+      "audio-covers-create",
+      "audio-mashups-create"
+    ],
+    "execution_note": "15–360 second target; strict/guidance only where exposed."
+  },
+  {
+    "id": "exclude-field",
+    "status": "mcp",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "negative_style and vocal_gender require compatible route/grant; not inferred across tools."
+  },
+  {
+    "id": "vocal-gender",
+    "status": "mcp",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "negative_style and vocal_gender require compatible route/grant; not inferred across tools."
+  },
+  {
+    "id": "remaster-variation",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No dedicated subtle/normal/high remaster parameter."
+  },
+  {
+    "id": "word-level-edit",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-lyrics-alignment",
+      "audio-listen"
+    ],
+    "execution_note": "Single reference and Simple instruction; generative rather than deterministic. audio-edit never changes sung audio."
+  },
+  {
+    "id": "section-language-edit",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-lyrics-alignment",
+      "audio-listen"
+    ],
+    "execution_note": "Single reference and Simple instruction; generative rather than deterministic. audio-edit never changes sung audio."
+  },
+  {
+    "id": "replace-section",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-lyrics-alignment",
+      "audio-listen"
+    ],
+    "execution_note": "Single reference and Simple instruction; generative rather than deterministic. audio-edit never changes sung audio."
+  },
+  {
+    "id": "editor-add-section",
+    "status": "mcp",
+    "tools": [
+      "audio-create",
+      "audio-lyrics-alignment",
+      "audio-listen"
+    ],
+    "execution_note": "Single reference and Simple instruction; generative rather than deterministic. audio-edit never changes sung audio."
+  },
+  {
+    "id": "extend-song",
+    "status": "mcp",
+    "tools": [
+      "audio-extensions-create",
+      "audio-wait"
+    ],
+    "execution_note": "Continuation only from explicit time."
+  },
+  {
+    "id": "assemble-whole-song",
+    "status": "mcp",
+    "tools": [
+      "audio-full-song",
+      "audio-wait"
+    ],
+    "execution_note": "Free join of completed chain, up to 20 segments."
+  },
+  {
+    "id": "crop-song",
+    "status": "hybrid",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Simple can request section removal; exact crop is manual/local."
+  },
+  {
+    "id": "editor-fades",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exact music timeline fades, reordering or speed adjustment tool."
+  },
+  {
+    "id": "editor-reorder",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exact music timeline fades, reordering or speed adjustment tool."
+  },
+  {
+    "id": "remix-speed",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exact music timeline fades, reordering or speed adjustment tool."
+  },
+  {
+    "id": "cover-song",
+    "status": "mcp",
+    "tools": [
+      "audio-covers-create",
+      "audio-wait"
+    ],
+    "execution_note": "Pass source lyrics for vocal cover; omission may make instrumental."
+  },
+  {
+    "id": "reuse-prompt",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve",
+      "audio-create"
+    ],
+    "execution_note": "Read effective visible fields; create using compatible fields, not deterministic reproduction."
+  },
+  {
+    "id": "remaster-song",
+    "status": "hybrid",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Natural-language reference transformation; no dedicated operation-specific setting or preservation guarantee."
+  },
+  {
+    "id": "add-vocals",
+    "status": "hybrid",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Natural-language reference transformation; no dedicated operation-specific setting or preservation guarantee."
+  },
+  {
+    "id": "add-instrumental",
+    "status": "hybrid",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Natural-language reference transformation; no dedicated operation-specific setting or preservation guarantee."
+  },
+  {
+    "id": "sample-isolate-build",
+    "status": "hybrid",
+    "tools": [
+      "audio-create"
+    ],
+    "execution_note": "Natural-language reference transformation; no dedicated operation-specific setting or preservation guarantee."
+  },
+  {
+    "id": "mashup",
+    "status": "mcp",
+    "tools": [
+      "audio-mashups-create",
+      "audio-create"
+    ],
+    "execution_note": "Two parents on dedicated route; up to ten references on Simple."
+  },
+  {
+    "id": "persona-create",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No corresponding creation/selection/training/personalization tool; existing custom model use is separate."
+  },
+  {
+    "id": "persona-use",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No corresponding creation/selection/training/personalization tool; existing custom model use is separate."
+  },
+  {
+    "id": "my-taste",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No corresponding creation/selection/training/personalization tool; existing custom model use is separate."
+  },
+  {
+    "id": "custom-model-create",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No corresponding creation/selection/training/personalization tool; existing custom model use is separate."
+  },
+  {
+    "id": "voice-create",
+    "status": "hybrid",
+    "tools": [
+      "voices-start",
+      "voices-list"
+    ],
+    "execution_note": "Start through MCP; human enrollment/verification on Suno required."
+  },
+  {
+    "id": "voice-verification",
+    "status": "hybrid",
+    "tools": [
+      "voices-start",
+      "voices-list"
+    ],
+    "execution_note": "Start through MCP; human enrollment/verification on Suno required."
+  },
+  {
+    "id": "voice-conditioning",
+    "status": "mcp",
+    "tools": [
+      "voices-list",
+      "audio-create",
+      "audio-covers-create",
+      "audio-extensions-create",
+      "speech-create"
+    ],
+    "execution_note": "Use authorized ready voice where parameter exposed."
+  },
+  {
+    "id": "custom-model-migration",
+    "status": "hybrid",
+    "tools": [
+      "custom-models-list",
+      "audio-create"
+    ],
+    "execution_note": "Select ready allowed existing model; migration itself not controlled by MCP."
+  },
+  {
+    "id": "sounds-one-shot",
+    "status": "mcp",
+    "tools": [
+      "sounds-create"
+    ],
+    "execution_note": "Two takes, loop boolean, optional key and tempo 1–300; model sets length."
+  },
+  {
+    "id": "sounds-loop",
+    "status": "mcp",
+    "tools": [
+      "sounds-create"
+    ],
+    "execution_note": "Two takes, loop boolean, optional key and tempo 1–300; model sets length."
+  },
+  {
+    "id": "sounds-tempo-key",
+    "status": "mcp",
+    "tools": [
+      "sounds-create"
+    ],
+    "execution_note": "Two takes, loop boolean, optional key and tempo 1–300; model sets length."
+  },
+  {
+    "id": "speech-generate",
+    "status": "mcp",
+    "tools": [
+      "speech-create",
+      "audio-retrieve",
+      "audio-download"
+    ],
+    "execution_note": "Script or prompt, voice/style where allowed, backing_music and duration; download approval may apply."
+  },
+  {
+    "id": "speech-direction",
+    "status": "mcp",
+    "tools": [
+      "speech-create",
+      "audio-retrieve",
+      "audio-download"
+    ],
+    "execution_note": "Script or prompt, voice/style where allowed, backing_music and duration; download approval may apply."
+  },
+  {
+    "id": "speech-delivery",
+    "status": "mcp",
+    "tools": [
+      "speech-create",
+      "audio-retrieve",
+      "audio-download"
+    ],
+    "execution_note": "Script or prompt, voice/style where allowed, backing_music and duration; download approval may apply."
+  },
+  {
+    "id": "studio-chat-arrangement",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "audio-upload-create",
+      "audio-retrieve",
+      "library-list",
+      "audio-listen"
+    ],
+    "execution_note": "Song-level generation/upload/library and lineage are available; no Studio project or take lane editing/control."
+  },
+  {
+    "id": "studio-chat-generate",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "audio-upload-create",
+      "audio-retrieve",
+      "library-list",
+      "audio-listen"
+    ],
+    "execution_note": "Song-level generation/upload/library and lineage are available; no Studio project or take lane editing/control."
+  },
+  {
+    "id": "studio-takes",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "audio-upload-create",
+      "audio-retrieve",
+      "library-list",
+      "audio-listen"
+    ],
+    "execution_note": "Song-level generation/upload/library and lineage are available; no Studio project or take lane editing/control."
+  },
+  {
+    "id": "studio-library",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "audio-upload-create",
+      "audio-retrieve",
+      "library-list",
+      "audio-listen"
+    ],
+    "execution_note": "Song-level generation/upload/library and lineage are available; no Studio project or take lane editing/control."
+  },
+  {
+    "id": "studio-audio-import",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "audio-upload-create",
+      "audio-retrieve",
+      "library-list",
+      "audio-listen"
+    ],
+    "execution_note": "Song-level generation/upload/library and lineage are available; no Studio project or take lane editing/control."
+  },
+  {
+    "id": "studio-lineage",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "audio-upload-create",
+      "audio-retrieve",
+      "library-list",
+      "audio-listen"
+    ],
+    "execution_note": "Song-level generation/upload/library and lineage are available; no Studio project or take lane editing/control."
+  },
+  {
+    "id": "studio-project",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-chat",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-chat-history",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-take-feedback",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-commit-take",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-record-audio",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-record-preroll",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-latency",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-tempo-meter",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-loop",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-reverse",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-warp",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-quantize",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-pitch",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-formant",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-speed",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-gain",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-clip-split",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "studio-dry",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No exposed music Studio timeline/recording/clip/Chat session operation."
+  },
+  {
+    "id": "midi-import",
+    "status": "mcp",
+    "tools": [
+      "midi-upload-create",
+      "midi-upload-complete",
+      "audio-create"
+    ],
+    "execution_note": "Score conditioning, not Studio timeline import; Simple v6-wild only."
+  },
+  {
+    "id": "midi-to-audio",
+    "status": "mcp",
+    "tools": [
+      "midi-upload-create",
+      "midi-upload-complete",
+      "audio-create"
+    ],
+    "execution_note": "Score conditioning, not Studio timeline import; Simple v6-wild only."
+  },
+  {
+    "id": "midi-record",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "midi-piano-roll",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "midi-velocity",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "midi-quantize",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "midi-chords",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "midi-arpeggiator",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "midi-computer-keyboard",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "midi-controller",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "midi-learn",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No MIDI editor, recording or controller operation."
+  },
+  {
+    "id": "audio-to-midi",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "audio-midi"
+    ],
+    "execution_note": "Requires Premier/Studio, returns .mid URL; not full arbitrary Studio MIDI export."
+  },
+  {
+    "id": "midi-export",
+    "status": "hybrid",
+    "tools": [
+      "account-usage",
+      "audio-midi"
+    ],
+    "execution_note": "Requires Premier/Studio, returns .mid URL; not full arbitrary Studio MIDI export."
+  },
+  {
+    "id": "synth-wavetable",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No synthesizer parameter, patch or instrument editor."
+  },
+  {
+    "id": "synth-oscillators",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No synthesizer parameter, patch or instrument editor."
+  },
+  {
+    "id": "synth-unison",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No synthesizer parameter, patch or instrument editor."
+  },
+  {
+    "id": "synth-filter",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No synthesizer parameter, patch or instrument editor."
+  },
+  {
+    "id": "synth-modulation",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No synthesizer parameter, patch or instrument editor."
+  },
+  {
+    "id": "synth-playing-mode",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No synthesizer parameter, patch or instrument editor."
+  },
+  {
+    "id": "synth-own-wave",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No synthesizer parameter, patch or instrument editor."
+  },
+  {
+    "id": "fx-chain",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-eq",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-compressor",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-sidechain",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-reverb",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-convolution",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-delay",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-distortion",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-gate",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-presets-bypass",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "fx-custom-plugin",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music effects or plugin editor."
+  },
+  {
+    "id": "automation-lanes",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music automation lane or parameter controls."
+  },
+  {
+    "id": "automation-curves",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music automation lane or parameter controls."
+  },
+  {
+    "id": "automation-volume-pan",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music automation lane or parameter controls."
+  },
+  {
+    "id": "automation-effects",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music automation lane or parameter controls."
+  },
+  {
+    "id": "automation-knob-lock",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No music automation lane or parameter controls."
+  },
+  {
+    "id": "stems-auto",
+    "status": "mcp",
+    "tools": [
+      "audio-stems-create",
+      "audio-stems-retrieve"
+    ],
+    "execution_note": "Two/twelve parts, two takes, known cost and partial status."
+  },
+  {
+    "id": "stems-advanced",
+    "status": "mcp",
+    "tools": [
+      "audio-stems-create",
+      "audio-stems-retrieve"
+    ],
+    "execution_note": "Two/twelve parts, two takes, known cost and partial status."
+  },
+  {
+    "id": "stems-target",
+    "status": "hybrid",
+    "tools": [
+      "audio-upload-create",
+      "audio-upload-complete",
+      "audio-stems-create",
+      "audio-create"
+    ],
+    "execution_note": "Target via separation or natural-language instruction; source must be eligible finished clip; no exact arbitrary target control."
+  },
+  {
+    "id": "stems-external-audio",
+    "status": "hybrid",
+    "tools": [
+      "audio-upload-create",
+      "audio-upload-complete",
+      "audio-stems-create",
+      "audio-create"
+    ],
+    "execution_note": "Target via separation or natural-language instruction; source must be eligible finished clip; no exact arbitrary target control."
+  },
+  {
+    "id": "export-song-mp3",
+    "status": "mcp",
+    "tools": [
+      "audio-download"
+    ],
+    "execution_note": "Check ownership, format and requires_credit; confirm only when approved."
+  },
+  {
+    "id": "export-song-wav",
+    "status": "mcp",
+    "tools": [
+      "audio-download"
+    ],
+    "execution_note": "Check ownership, format and requires_credit; confirm only when approved."
+  },
+  {
+    "id": "export-redownload",
+    "status": "mcp",
+    "tools": [
+      "audio-download"
+    ],
+    "execution_note": "Check ownership, format and requires_credit; confirm only when approved."
+  },
+  {
+    "id": "export-song-stems",
+    "status": "mcp",
+    "tools": [
+      "audio-stems-retrieve",
+      "audio-download"
+    ],
+    "execution_note": "Download actual stem IDs, preserve alignment; verify entitlement."
+  },
+  {
+    "id": "export-song-video",
+    "status": "hybrid",
+    "tools": [
+      "sequence-export",
+      "video-assemble",
+      "visuals-download"
+    ],
+    "execution_note": "Can export Visuals assets/music videos; no generic legacy song-video endpoint."
+  },
+  {
+    "id": "export-studio-full",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No Studio export operation; use manual UI and validate resulting files."
+  },
+  {
+    "id": "export-studio-range",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No Studio export operation; use manual UI and validate resulting files."
+  },
+  {
+    "id": "export-studio-multitrack",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No Studio export operation; use manual UI and validate resulting files."
+  },
+  {
+    "id": "export-studio-stem",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No Studio export operation; use manual UI and validate resulting files."
+  },
+  {
+    "id": "library-search",
+    "status": "mcp",
+    "tools": [
+      "library-search",
+      "library-list",
+      "library-liked",
+      "audio-retrieve"
+    ],
+    "execution_note": "Page/filter; fetch individual lyrics; liked songs separate."
+  },
+  {
+    "id": "workspaces",
+    "status": "mcp",
+    "tools": [
+      "workspaces-list",
+      "workspaces-create",
+      "workspaces-update-clips"
+    ],
+    "execution_note": "Workspace filing moves songs; inspect skipped IDs."
+  },
+  {
+    "id": "playlists",
+    "status": "mcp",
+    "tools": [
+      "playlists-list",
+      "playlists-list-clips",
+      "playlists-create",
+      "playlists-add-clips",
+      "playlists-remove-clips"
+    ],
+    "execution_note": "Add/remove owned playlist songs, default private; no arbitrary reorder tool."
+  },
+  {
+    "id": "playlist-to-album",
+    "status": "manual",
+    "tools": [
+      "albums-list",
+      "albums-list-clips"
+    ],
+    "execution_note": "Read existing albums only; no album mutation tool."
+  },
+  {
+    "id": "album-create",
+    "status": "manual",
+    "tools": [
+      "albums-list",
+      "albums-list-clips"
+    ],
+    "execution_note": "Read existing albums only; no album mutation tool."
+  },
+  {
+    "id": "album-sequence",
+    "status": "manual",
+    "tools": [
+      "albums-list",
+      "albums-list-clips"
+    ],
+    "execution_note": "Read existing albums only; no album mutation tool."
+  },
+  {
+    "id": "album-publish",
+    "status": "manual",
+    "tools": [
+      "albums-list",
+      "albums-list-clips"
+    ],
+    "execution_note": "Read existing albums only; no album mutation tool."
+  },
+  {
+    "id": "album-edit",
+    "status": "manual",
+    "tools": [
+      "albums-list",
+      "albums-list-clips"
+    ],
+    "execution_note": "Read existing albums only; no album mutation tool."
+  },
+  {
+    "id": "song-trash",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No matching tool; no bypass or destructive action by default."
+  },
+  {
+    "id": "song-restore",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No matching tool; no bypass or destructive action by default."
+  },
+  {
+    "id": "song-permanent-delete",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No matching tool; no bypass or destructive action by default."
+  },
+  {
+    "id": "song-link-share",
+    "status": "mcp",
+    "tools": [
+      "audio-retrieve"
+    ],
+    "execution_note": "Use actual song_url; do not change visibility without request."
+  },
+  {
+    "id": "song-publication",
+    "status": "mcp",
+    "tools": [
+      "audio-settings"
+    ],
+    "execution_note": "Explicit authorization, separate publication/remix settings; partial update possible."
+  },
+  {
+    "id": "remix-permission",
+    "status": "mcp",
+    "tools": [
+      "audio-settings"
+    ],
+    "execution_note": "Explicit authorization, separate publication/remix settings; partial update possible."
+  },
+  {
+    "id": "hooks-post",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No Hooks posting operation; prepare video without publishing."
+  },
+  {
+    "id": "cover-art-edit",
+    "status": "mcp",
+    "tools": [
+      "audio-edit"
+    ],
+    "execution_note": "Use eligible ready Visuals image ID; metadata only."
+  },
+  {
+    "id": "mobile-create",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "library-list",
+      "library-search"
+    ],
+    "execution_note": "Host may operate from mobile; native app UI behavior not established by contract."
+  },
+  {
+    "id": "mobile-library",
+    "status": "hybrid",
+    "tools": [
+      "audio-create",
+      "library-list",
+      "library-search"
+    ],
+    "execution_note": "Host may operate from mobile; native app UI behavior not established by contract."
+  },
+  {
+    "id": "mobile-offline",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No offline caching, subscription change or credit purchasing operation."
+  },
+  {
+    "id": "mobile-subscription",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No offline caching, subscription change or credit purchasing operation."
+  },
+  {
+    "id": "credits-topup",
+    "status": "manual",
+    "tools": [],
+    "execution_note": "No offline caching, subscription change or credit purchasing operation."
+  },
+  {
+    "id": "credits-generation",
+    "status": "mcp",
+    "tools": [
+      "account-usage"
+    ],
+    "execution_note": "Read separate ledgers, not permission to spend."
+  },
+  {
+    "id": "credits-downloads",
+    "status": "mcp",
+    "tools": [
+      "account-usage"
+    ],
+    "execution_note": "Read separate ledgers, not permission to spend."
+  },
+  {
+    "id": "commercial-own-output",
+    "status": "advisory",
+    "tools": [],
+    "execution_note": "Review current terms, source rights and actual entitlement; no legal status inference from connector."
+  },
+  {
+    "id": "commercial-other-remix",
+    "status": "advisory",
+    "tools": [],
+    "execution_note": "Review current terms, source rights and actual entitlement; no legal status inference from connector."
+  },
+  {
+    "id": "input-rights",
+    "status": "advisory",
+    "tools": [],
+    "execution_note": "Review current terms, source rights and actual entitlement; no legal status inference from connector."
+  },
+  {
+    "id": "voice-rights",
+    "status": "advisory",
+    "tools": [],
+    "execution_note": "Review current terms, source rights and actual entitlement; no legal status inference from connector."
+  }
+]
