@@ -1,5 +1,7 @@
 # Sounds, Speech and non-song audio
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 ## Sounds is a distinct task surface
 
 The Sounds feature is described as experimental and intended for sound effects, instrumental samples and ambience. It offers **One Shot** and **Loop**, with optional BPM/key direction, and produces two candidates. Precise prompts about an audible object or event are preferable to vague scenic words that may turn into music. Duration, isolation and loop behavior remain things to check. [sounds](source-register.md#sounds)

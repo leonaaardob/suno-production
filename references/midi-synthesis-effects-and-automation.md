@@ -1,5 +1,7 @@
 # MIDI, synthesis, effects and automation
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 ## MIDI as editable musical intent
 
 Studio supports MIDI tracks, piano-roll note editing, drawing/moving/resizing notes, quantization and velocities. Musical typing, external controllers, chord tools and an arpeggiator allow note entry without uploading a finished recording. MIDI Learn connects supported hardware controls to parameters. [studio-midi](source-register.md#studio-midi)

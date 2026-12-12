@@ -1,5 +1,7 @@
 # Library, albums, mobile and publication
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 ## Organize production separately from release
 
 Workspaces group material during creation, including edits and extensions; the guide describes creating them from the Create surface, moving selected songs and filtering the view. A workspace is an organizational container, not automatically a public release. [workspaces](source-register.md#workspaces)

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "mode": null,
+  "budget": {
+    "music_credits": null,
+    "download_credits": null,
+    "visuals_credits": null
+  },
+  "max_generation_calls": null
+}

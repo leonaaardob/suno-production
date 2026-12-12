@@ -1,0 +1,54 @@
+[
+  {
+    "name": "albums-list",
+    "contract": "List albums\n\nLists the albums the signed-in suno.com user owns, drafts included, in the\norder their suno.com Albums page shows them. `status` is the album's current\nstate: `draft` until the user publishes it on suno.com, which makes every song\nin it public, and `draft` again if they unpublish it (`published_at` then says it\nwas once out). A `private` album is unlisted, not hidden: anyone with its\n`album_url` can open it. There is no tool to make, fill or publish an album,\nso never offer to. Pass `next_cursor` back\nas `cursor`, with the same `query`, for the next page; it is absent on the\nlast. Use `query` to find an album the user names. A user whose suno.com\naccount has no Albums page has none.\n\n```ts\nalbums-list(args: {\ncursor?: string,\nlimit?: integer, // default: 25, minimum: 1, maximum: 50\n// Text the album's name contains, ignoring case.\nquery?: string, // maxLength: 200\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "albums-list-clips",
+    "contract": "List the songs in an album\n\nLists the songs in an album the signed-in suno.com user owns, in track order.\nEach item is the audio-retrieve object with the creator's `handle`; play it at\nits `song_url`. Songs since hidden, trashed, or by a creator who blocked the\nuser are left out, so a page can be short; keep paging with `next_cursor`.\nThrough MCP, items leave out `metadata.lyrics`. Another user's album, a\nplaylist, or an unknown id returns 404.\n\n```ts\nalbums-list-clips(args: {\n// The `next_cursor` of the previous page.\ncursor?: string,\n// Album ID, from albums-list.\nid: string,\nlimit?: integer, // default: 10, minimum: 1, maximum: 50\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "library-liked",
+    "contract": "List liked suno.com songs\n\nFor a user signed in with Suno whose token grants `library:read`: lists the songs\nthey liked on suno.com, by anyone, most recently liked first, as Liked Songs does.\nEach item is the audio-retrieve object with the creator's `handle`; play it at its\n`song_url`. Songs since hidden, trashed, or by a creator who blocked the user are\nleft out, so a page can be short; keep paging with `next_cursor`. Through MCP,\nitems leave out `metadata.lyrics`. An API-key account, or a token without the\nscope, gets a 403.\n\n```ts\nlibrary-liked(args: {\n// The `next_cursor` of the previous page.\ncursor?: string,\nlimit?: integer, // default: 10, minimum: 1, maximum: 50\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "library-list",
+    "contract": "List suno.com songs\n\nFor a user signed in with Suno whose token grants `library:read`: lists the\nfinished songs in their suno.com library, newest first, as My Songs does. Each\nitem is the audio-retrieve object, with its `play_count`, `like_count` and\n`comment_count` and, for a cover, extension or mashup, the song it was made\nfrom; play it at its `song_url`. Page with\n`next_cursor`. Pass `workspace_id` to list what is in a workspace, and `liked`,\n`visibility`, `downloaded` or `origin` to filter as My Songs does. For songs the\nuser liked by anyone, use library-liked. Through MCP, items leave out\n`metadata.lyrics`; audio-retrieve returns them for the user's own songs. An\nAPI-key account, or a token without the scope, gets a 403.\n\n```ts\nlibrary-list(args: {\n// The `next_cursor` of the previous page.\ncursor?: string,\n// Only songs the user has downloaded, or exported from Studio.\ndownloaded?: boolean, // default: false\n// Only the user's own songs they have liked. Songs by others that they liked are in library-liked.\nliked?: boolean, // default: false\nlimit?: integer, // default: 10, minimum: 1, maximum: 50\n// Only songs made this way, as My Songs' type filter names it.\norigin?: \"upload\" | \"cover\" | \"extension\" | \"remaster\",\n// Only public songs, or only private ones.\nvisibility?: \"public\" | \"private\",\n// Only the user's own songs filed in this workspace, which a user may call a project, from workspaces-list. Collaborators' songs in a shared workspace are not listed.\nworkspace_id?: string, // format: \"uuid\"\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "library-search",
+    "contract": "Search the songs the user made\n\nSearches only the songs the user made on suno.com, never songs by other creators: a\nsong by someone else that the user liked is in library-liked, so when a search returns\nno songs and no `next_cursor`, look there before saying the song isn't in their\naccount. For a user signed in with Suno whose token grants `library:search`: lists\ntheir finished songs whose title or style contains `query`, newest first, including\nthe ones filed in a workspace. Items, paging and filters are those of library-list.\nAn API-key account, or a token without the scope, gets a 403.\n\n```ts\nlibrary-search(args: {\n// The `next_cursor` of the previous page.\ncursor?: string,\n// Only songs the user has downloaded, or exported from Studio.\ndownloaded?: boolean, // default: false\n// Only the user's own songs they have liked. Songs by others that they liked are in library-liked.\nliked?: boolean, // default: false\nlimit?: integer, // default: 10, minimum: 1, maximum: 50\n// Only songs made this way, as My Songs' type filter names it.\norigin?: \"upload\" | \"cover\" | \"extension\" | \"remaster\",\n// Text the song's title or style contains.\nquery?: string, // minLength: 1, maxLength: 200\n// Only public songs, or only private ones.\nvisibility?: \"public\" | \"private\",\n// Only the user's own songs filed in this workspace, which a user may call a project, from workspaces-list. Collaborators' songs in a shared workspace are not listed.\nworkspace_id?: string, // format: \"uuid\"\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "playlists-add-clips",
+    "contract": "Add songs to a playlist\n\nAdds songs to a playlist the signed-in suno.com user owns. Each song that\ncould not be added is listed in `failed` with the reason.\n\n```ts\nplaylists-add-clips(args: {\nclip_ids: string[], // minItems: 1, maxItems: 100\n// Playlist ID.\nid: string,\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "playlists-create",
+    "contract": "Create a playlist\n\nCreates a playlist in the signed-in suno.com user's library, private unless\n`visibility` is `public`. The name passes the same content check suno.com\nruns: disallowed text returns 400.\n\n```ts\nplaylists-create(args: {\ndescription?: string, // maxLength: 2000\nname: string, // minLength: 1, maxLength: 100\nvisibility?: \"public\" | \"private\", // default: \"private\"\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "playlists-list",
+    "contract": "List playlists\n\nLists the playlists the signed-in suno.com user owns, most recently updated\nfirst. Pass `next_cursor` back as `cursor`, with the same `query`, for the next\npage; it is absent on the last. Use `query` to find a playlist the user names.\n\n```ts\nplaylists-list(args: {\ncursor?: string,\nlimit?: integer, // default: 25, minimum: 1, maximum: 50\n// Text the playlist's name contains, ignoring case.\nquery?: string, // maxLength: 200\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "playlists-list-clips",
+    "contract": "List the songs in a playlist\n\nLists the songs in a playlist the signed-in suno.com user owns, in the\nplaylist's order. It also lists Suno's holiday collection,\n`b5adcaec-2cb5-4c26-93f3-adb91037bc95`: public-domain holiday classics such as\nJingle Bells, Silent Night and Deck the Halls, which anyone may remix. When the user\nasks to remix or cover a holiday song and names no song of their own, list the\ncollection with `limit` 50, take the song whose title matches, and pass its `id` to\naudio-covers-create with its `metadata.lyrics` as `lyrics`, so the cover is sung,\nrather than writing the song anew; leave `lyrics` out only when the user wants an\ninstrumental. Each item is the audio-retrieve object with the\ncreator's `handle`; play it at its `song_url`. Songs since hidden, trashed, or by a\ncreator who blocked the user are left out, so a page can be short; keep paging with\n`next_cursor`. Through MCP, items leave out `metadata.lyrics`, except the holiday\ncollection's. Any other user's playlist, an album, or an unknown id returns 404.\n\n```ts\nplaylists-list-clips(args: {\n// The `next_cursor` of the previous page.\ncursor?: string,\n// Playlist ID, from playlists-list, or the holiday collection's.\nid: string,\nlimit?: integer, // default: 10, minimum: 1, maximum: 50\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "playlists-remove-clips",
+    "contract": "Remove songs from a playlist\n\nTakes songs out of a playlist the signed-in suno.com user owns. The songs stay\nin their library. Every requested id is listed in `removed`, including any that\nwere not in the playlist. Adding a song back puts it at the end, not where it was.\n\n```ts\nplaylists-remove-clips(args: {\nclip_ids: string[], // minItems: 1, maxItems: 100\n// Playlist ID.\nid: string,\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "workspaces-create",
+    "contract": "Create a workspace\n\nCreates a workspace, the folder of songs a user may call a project, in the\nsigned-in suno.com user's library. The name and description pass the same\ncontent check suno.com runs: disallowed text returns 400, and 503 means the\ncheck could not run — retry later.\n\n```ts\nworkspaces-create(args: {\ndescription?: string, // maxLength: 2000\nname: string, // minLength: 1, maxLength: 100\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "workspaces-list",
+    "contract": "List workspaces\n\nLists the workspaces the signed-in suno.com user owns or was invited to, most\nrecent activity first. A workspace is a folder of songs on suno.com, which a\nuser may call a project; it is not a playlist or an album. Pass `next_cursor`\nback as `cursor`, with the same `query`, for the next page; it is absent on the\nlast. Songs in no workspace are not listed as one. Use `query` to find a\nworkspace or project the user names.\n\n```ts\nworkspaces-list(args: {\ncursor?: string,\n// Text the workspace's name contains, ignoring case.\nquery?: string, // maxLength: 200\n}): Promise<unknown>;\n```"
+  },
+  {
+    "name": "workspaces-update-clips",
+    "contract": "File songs in a workspace\n\nAdds songs to a workspace, which a user may call a project, and takes others\nout of it. A song is in at most one workspace, so adding moves it out of the\none it was in. A song the user may not file or remove is left where it is and\nlisted in `skipped`, so check it rather than assuming every id moved. Workspace\nids and playlist ids are different.\n\n```ts\nworkspaces-update-clips(args: {\nadd?: string[], // maxItems: 50\n// Workspace ID.\nid: string,\nremove?: string[], // maxItems: 50\n}): Promise<unknown>;\n```"
+  }
+]

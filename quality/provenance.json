@@ -46,5 +46,15 @@
     "Original CSV duplicates",
     "Original future-skill implementation brief"
   ],
-  "excluded_duplicates_note": "No substantive source knowledge was discarded; consolidated duplicate readers and design-only files are not runtime references."
+  "excluded_duplicates_note": "No substantive source knowledge was discarded; consolidated duplicate readers and design-only files are not runtime references.",
+  "mcp_overlay": {
+    "snapshot": "2026-12-12",
+    "source": "Authenticated official Suno connector in ChatGPT, host-visible tool descriptions and typed signatures; names normalized to operation IDs.",
+    "tool_count": 61,
+    "capture": "complete descriptions, including all exposed inputs and documented output types; wire schema not captured",
+    "contract_comparison": "all 61 normalized descriptions independently compared to live host catalog",
+    "account_and_visuals": "read-only account usage and model catalog observed; no account-identifying data or balance persisted",
+    "execution_verification": "no mutation, paid generation or audio-quality trial performed",
+    "original_corpus_preserved": true
+  }
 }

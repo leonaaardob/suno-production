@@ -3,6 +3,10 @@
 This package provides decision procedures and local text utilities. It does not
 include Suno authentication, browser automation, a downloader, a voice service,
 or an official/third-party API client. Do not install such tools automatically.
+Version 1.1 uses a host-provided authorized official Suno MCP in automatic mode.
+Read the [configuration](mcp/configuration.md) and [MCP execution rules](mcp/execution.md)
+before operating. In manual mode do not mutate Suno; separate draft/inspect/execute
+intent from who performs the action.
 
 ## Preflight and permission
 
@@ -15,7 +19,7 @@ A request such as "write a Suno prompt" permits drafting, not a charged generati
 A request explicitly authorizing a known operation already supplies that scope;
 do not demand a redundant confirmation. A generation batch needs a defined count
 or spending envelope. Resolve an unknown action price before spending against a
-limited authorization. Track charged credits, song-download allowances and money
+limited authorization. Track charged credits, song-download allowances, Visuals credits and money
 separately. Do not confuse an estimate with an observed charge.
 
 Require separate authorization for new purchases, public release, changing remix

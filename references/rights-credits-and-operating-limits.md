@@ -1,5 +1,7 @@
 # Rights, credits and operating limits
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 This chapter summarizes documented Suno operating rules as of 8 October 2026. It is not a legal opinion about a particular recording, territory, distributor or client agreement. A commercial release should recheck current terms and source permissions.
 
 ## Three separate questions

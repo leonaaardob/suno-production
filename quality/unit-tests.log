@@ -1,3 +1,13 @@
+test_config_schema_and_fail_closed (test_mcp.MCPTests.test_config_schema_and_fail_closed) ... ok
+test_contract_inventory_and_fingerprints (test_mcp.MCPTests.test_contract_inventory_and_fingerprints) ... ok
+test_drift_detects_parameter_change_and_missing_new_tools (test_mcp.MCPTests.test_drift_detects_parameter_change_and_missing_new_tools) ... ok
+test_drift_identical (test_mcp.MCPTests.test_drift_identical) ... ok
+test_full_capability_coverage (test_mcp.MCPTests.test_full_capability_coverage) ... ok
+test_full_workflow_coverage (test_mcp.MCPTests.test_full_workflow_coverage) ... ok
+test_generation_nested_controls_and_constraints (test_mcp.MCPTests.test_generation_nested_controls_and_constraints) ... ok
+test_route_tools_and_manual_gaps (test_mcp.MCPTests.test_route_tools_and_manual_gaps) ... ok
+test_sung_edit_not_metadata (test_mcp.MCPTests.test_sung_edit_not_metadata) ... ok
+test_visuals_catalog_scope (test_mcp.MCPTests.test_visuals_catalog_scope) ... ok
 test_all_feature_routes_resolve (test_tools.LookupTests.test_all_feature_routes_resolve) ... ok
 test_empty_search_rejected (test_tools.LookupTests.test_empty_search_rejected) ... ok
 test_exact_feature_contains_evidence (test_tools.LookupTests.test_exact_feature_contains_evidence) ... ok
@@ -76,6 +86,6 @@ test_unicode_replacement (test_tools.SubtitleTests.test_unicode_replacement) ...
 test_unknown_cue_rejected (test_tools.SubtitleTests.test_unknown_cue_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 76 tests in 1.913s
+Ran 86 tests in 48.289s
 
 OK

@@ -1,5 +1,7 @@
 # Models, creation modes and controls
 
+> The original 2026-10-08 application knowledge below is retained. For official MCP execution, use the newer [contract and surface-specific limits](mcp/README.md) and [execution overlay](mcp/execution.md). The MCP does not expose every UI feature; its live signature and grants govern actual calls.
+
 Use this chapter for new generations and controlled comparisons. Values below are descriptions or explicitly labeled test starting points; no numeric setting is claimed to be optimal for all music.
 
 ## Selecting a route
